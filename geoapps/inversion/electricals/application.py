@@ -1266,11 +1266,8 @@ class InversionApp(PlotSelection2D):
                     if key[0] == "_":
                         key = key[1:]
 
-                    if (
-                        isinstance(value, UUID)
-                        and self.workspace.get_entity(value)[0] is not None
-                    ):
-                        value = self.workspace.get_entity(value)[0]
+                    if isinstance(value, UUID):
+                        value = self.workspace.get_entity(value)[0] or value
 
                     param_dict[key] = value
 
