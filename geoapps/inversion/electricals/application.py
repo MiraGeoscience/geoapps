@@ -1049,30 +1049,7 @@ class InversionApp(PlotSelection2D):
             return
 
         # Widgets values populate params dictionary
-        param_dict = self.params.flatten(exclude_unset=False)
-        for key in self.__dict__:
-            if key not in param_dict:
-                continue
-
-            try:
-                if (
-                    isinstance(getattr(self, key), Widget)
-                    and key.lstrip("_") in param_dict
-                ):
-                    value = getattr(self, key).value
-                    if key[0] == "_":
-                        key = key[1:]
-
-                    if (
-                        isinstance(value, UUID)
-                        and self.workspace.get_entity(value)[0] is not None
-                    ):
-                        value = self.workspace.get_entity(value)[0]
-
-                    param_dict[key] = value
-
-            except AttributeError:
-                continue
+        param_dict = self.get_updated_options()
 
         # Create a new workspace and copy objects into it
         temp_geoh5 = f"{self.ga_group_name.value}_{time():.0f}.geoh5"
@@ -1266,6 +1243,38 @@ class InversionApp(PlotSelection2D):
 
             elif extension == ".geoh5":
                 self.h5file = self.file_browser.selected
+
+    def get_updated_options(self) -> dict:
+        """
+        Get the updated options from the widgets
+        """
+        ui_json = self.params.get_default_ui_json()
+        param_dict = self.params._recursive_flatten(
+            self.params.model_dump(exclude_unset=False), ui_json
+        )
+
+        for key in self.__dict__:
+            if key not in param_dict:
+                continue
+
+            try:
+                if (
+                    isinstance(getattr(self, key), Widget)
+                    and key.lstrip("_") in param_dict
+                ):
+                    value = getattr(self, key).value
+                    if key[0] == "_":
+                        key = key[1:]
+
+                    if isinstance(value, UUID):
+                        value = self.workspace.get_entity(value)[0] or value
+
+                    param_dict[key] = value
+
+            except AttributeError:
+                continue
+
+        return param_dict
 
 
 class SensorOptions(ObjectDataSelection):
