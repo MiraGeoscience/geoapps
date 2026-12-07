@@ -109,7 +109,6 @@ venv/
 ENV/
 env.bak/
 venv.bak/
-.conda-env
 
 # Spyder project settings
 .spyderproject
@@ -137,11 +136,15 @@ dmypy.json
 !/.idea/scopes/
 !/.idea/copyright/
 
-# customization
-get_custom_conda.bat
+# not using poetry to lock, but pixi
+/poetry.lock
 
-# not using poetry here, but conda lock
-poetry.lock
+# Pixi environments and local credentials
+.pixi/
+
+#version ignore
+geoapps/_version.py
+/_version.json
 
 # cleanup after tests
 *.geoh5.lock
@@ -161,5 +164,3 @@ poetry.lock
 /tests/dask-worker-space/
 /tests/run_tests/Temp/
 tests/**/*.geoh5
-/devtools/pyproject-sha.toml
-/devtools/conda_env_pylint.bat

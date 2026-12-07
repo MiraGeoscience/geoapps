@@ -10,9 +10,27 @@ Installation
 ^^^^^^^^^^^^
 **geoapps** is currently written for Python 3.12 or higher.
 
-Install **geoapps** from PyPI::
+Install with Pixi
+-----------------
 
-    $ pip install geoapps
+Install `Pixi <https://pixi.sh/>`_ version 0.84.2 or newer and external
+`uv <https://docs.astral.sh/uv/>`_, with both commands on ``PATH``, and clone the repository.
+From the checkout, install the locked runtime and the local package with::
+
+    pixi run --frozen --environment runtime install
+
+The package is installed in editable mode. Keep the source directory in place.
+
+
+Install with PyPI
+-----------------
+
+You should not install the package from PyPI, as the app requires conda packages to run.
+Still, you can install it in a conda environment without its dependencies (``--no-deps``).
+
+To install the **geoapps** package published on PyPI::
+
+    $ pip install -U --no-deps geoapps
 
 
 Feedback
