@@ -9,7 +9,7 @@ Installation
 Install Pixi
 ~~~~~~~~~~~~
 
-Install `Pixi <https://pixi.sh/>`_ and `uv <https://docs.astral.sh/uv/>`_, both on your ``PATH``.
+Install `Pixi <https://pixi.sh/>`_ and keep it on your ``PATH``.
 No Conda distribution is needed.
 
 Download the latest geoapps
@@ -27,19 +27,13 @@ Extract the package to your drive, preferably an SSD if available.
     :width: 50%
 
 
-Install the environment
-~~~~~~~~~~~~~~~~~~~~~~~
-
-From a command prompt in the extracted folder, install or update with::
-
-    $ pixi run --frozen --environment runtime install
-
-
 Running the applications
 ------------------------
-At this point, you will have all required packages to run the applications:
+Run ``Start_Applications.bat``, or from a command prompt in the extracted folder::
 
-Run ``Start_Applications.bat``
+    $ pixi run --frozen --environment runtime start
+
+The first run installs the required packages.
 
 .. figure:: ../images/run_applications.png
     :align: center
@@ -57,19 +51,10 @@ You should see the index page displayed in your default browser.
 From PyPI
 ---------
 
-**geoapps** can also be installed from PyPI, in an environment that already provides its dependencies::
+**geoapps** is also published on PyPI. You should not install it from PyPI alone,
+as the app requires conda packages to run.
+Still, you can install it in a conda environment without its dependencies (``--no-deps``)::
 
-    $ pip install --no-deps geoapps
-
-To install the latest development version of **geoapps**, you can use ``pip`` with the
-latest GitHub ``develop`` branch::
-
-    $ pip install --no-deps git+https://github.com/MiraGeoscience/geoapps.git@develop
+    $ pip install -U --no-deps geoapps
 
 For development, see `README-dev.rst <https://github.com/MiraGeoscience/geoapps/blob/develop/README-dev.rst>`_.
-
-.. note:: The Jupyter-Notebook applications can be `downloaded from source <https://github.com/MiraGeoscience/geoapps/archive/develop.zip>`_ :
-
-    .. figure:: ../images/download.png
-        :align: center
-        :width: 200

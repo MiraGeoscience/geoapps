@@ -111,28 +111,6 @@ include = [
 ]
 version = "0.0.0.dev0"
 
-[dependency-groups]
-dev = [
-    { include-group = "test" },
-    { include-group = "lint" },
-    "Pygments",
-]
-test = ["pytest", "pytest-cov", "pyyaml", "packaging"]
-lint = ["pylint>=4.0.9"]
-docs = [
-    "ipykernel",
-    "ipywidgets",
-    "jinja2",
-    "jupyter-sphinx",
-    "nbsphinx",
-    "numpydoc",
-    "packaging",
-    "plotly",
-    "sphinx",
-    "sphinx-gallery",
-    "sphinx-issues",
-]
-
 [tool.poetry.requires-plugins]
 poetry-dynamic-versioning = { version = ">=1.9.1, 1.*", extras = ["plugin"] }
 

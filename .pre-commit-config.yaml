@@ -60,7 +60,7 @@ repos:
     hooks:
     -   id: pylint
         name: pylint
-        entry: pixi exec --spec pixi=0.84.2 -- pixi run --frozen -e lint pylint
+        entry: pixi run --frozen -e lint lint
         language: system
         require_serial: true  # pylint does its own parallelism
         types: [python]

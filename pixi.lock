@@ -16,7 +16,6 @@ environments:
     - url: https://repo.prefix.dev/conda-forge/
     indexes:
     - https://pypi.org/simple
-    - https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple
     packages:
       linux-64:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/_openmp_mutex-4.5-8_kmp_llvm.conda
@@ -852,7 +851,6 @@ environments:
     - url: https://repo.prefix.dev/conda-forge/
     indexes:
     - https://pypi.org/simple
-    - https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple
     packages:
       linux-64:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/_openmp_mutex-4.5-8_kmp_llvm.conda
@@ -1484,7 +1482,6 @@ environments:
     - url: https://repo.prefix.dev/conda-forge/
     indexes:
     - https://pypi.org/simple
-    - https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple
     packages:
       linux-64:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/_openmp_mutex-4.5-8_kmp_llvm.conda
@@ -2057,7 +2054,6 @@ environments:
     - url: https://repo.prefix.dev/conda-forge/
     indexes:
     - https://pypi.org/simple
-    - https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple
     packages:
       linux-64:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/_openmp_mutex-4.5-8_kmp_llvm.conda
@@ -2628,7 +2624,6 @@ environments:
     - url: https://repo.prefix.dev/conda-forge/
     indexes:
     - https://pypi.org/simple
-    - https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple
     packages:
       linux-64:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/_openmp_mutex-4.5-8_kmp_llvm.conda
@@ -3201,7 +3196,6 @@ environments:
     - url: https://repo.prefix.dev/conda-forge/
     indexes:
     - https://pypi.org/simple
-    - https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple
     packages:
       linux-64:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/_openmp_mutex-4.5-8_kmp_llvm.conda
@@ -3745,7 +3739,6 @@ environments:
     - url: https://repo.prefix.dev/conda-forge/
     indexes:
     - https://pypi.org/simple
-    - https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple
     packages:
       linux-64:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/_openmp_mutex-4.5-8_kmp_llvm.conda
@@ -4287,7 +4280,6 @@ environments:
     - url: https://repo.prefix.dev/conda-forge/
     indexes:
     - https://pypi.org/simple
-    - https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple
     packages:
       linux-64:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/_openmp_mutex-4.5-8_kmp_llvm.conda

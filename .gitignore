@@ -139,8 +139,9 @@ dmypy.json
 # not using poetry to lock, but pixi
 /poetry.lock
 
-# Pixi environments and local credentials
-.pixi/
+# pixi environments
+.pixi/*
+!.pixi/config.toml
 
 #version ignore
 geoapps/_version.py

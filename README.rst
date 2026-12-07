@@ -71,13 +71,10 @@ Installation
 Install with Pixi
 -----------------
 
-With `Pixi <https://pixi.sh/>`_ and `uv <https://docs.astral.sh/uv/>`_ on ``PATH``,
-from the root of the sources (see `README-dev.rst`_ for authentication)::
+With `Pixi <https://pixi.sh/>`_ on ``PATH``, from the root of the sources,
+start the applications with **Start_applications.bat**, or::
 
-    pixi run --frozen --environment runtime install
-
-Keep the source folder in place (editable install).
-Start the applications with **Start_applications.bat**.
+    pixi run --frozen --environment runtime start
 
 Install with PyPI
 -----------------

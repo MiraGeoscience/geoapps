@@ -1,10 +1,10 @@
-:: Starts the geoapps notebooks. Requires Pixi and uv on PATH.
+:: Starts the geoapps notebooks. Requires Pixi on PATH.
 
 @echo off
 setlocal EnableDelayedExpansion
 
 pushd "%~dp0"
-pixi run --frozen --environment runtime start-notebook
+pixi run --frozen --environment runtime start
 set "EXIT_CODE=!errorlevel!"
 popd
 

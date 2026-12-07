@@ -77,12 +77,6 @@ surface-apps = { git = "https://github.com/MiraGeoscience/surface-apps.git", rev
 # simpeg-drivers = ">=0.6.0b3,==0.6.*"
 simpeg-drivers = { git = "https://github.com/MiraGeoscience/simpeg-drivers.git", rev = "release/ga-4.9" }
 
-[feature.mira-pypi.pypi-options]
-# requires authentication, see README-dev.rst
-extra-index-urls = [
-    "https://mirageoscienceltd.jfrog.io/artifactory/api/pypi/public-pypi-dev-local/simple",
-]
-
 [environments]
 default = { features = ["py312", "mira-pypi", "conda-rt", "webview", "test", "lint", "dev"], solve-group = "py312" }
 py312 = { features = ["py312", "mira-pypi", "conda-rt", "webview", "test", "lint"], solve-group = "py312" }
@@ -203,9 +197,8 @@ cmd = "sphinx-build -T -W -b {{builder}} docs {{outputdir}}/{{builder}}"
 description = "Install this package in editable mode"
 cmd = "uv pip install --python \"$CONDA_PREFIX\" --no-deps --editable . && uv pip check --python \"$CONDA_PREFIX\""
 
-[tasks.start-notebook]
+[tasks.start]
 description = "Start the geoapps notebooks"
-depends-on = ["install"]
 cmd = "python -m geoapps.scripts.start_notebook"
 
 [tasks.test-pyvers]

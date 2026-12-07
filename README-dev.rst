@@ -11,12 +11,6 @@ Prerequisites
 * `Pixi <https://pixi.sh/>`_ 0.84.2 and `uv <https://docs.astral.sh/uv/>`_, both on ``PATH``.
 * `Git LFS <https://git-lfs.com/>`_.
 * `prek <https://prek.j178.dev/>`_ for the Git hooks.
-* Mira Artifactory credentials::
-
-      pixi auth login mirageoscienceltd.jfrog.io
-
-  Never commit credentials. Without credentials, comment out ``extra-index-urls``
-  in ``pixi.toml`` and run ``pixi lock`` (do not commit these changes).
 
 For the IDE, use the interpreter in ``.pixi/envs/default`` and exclude ``.pixi`` from indexing
 (see `JetBrains integration <https://pixi.prefix.dev/latest/integration/editor/jetbrains/>`_).
@@ -33,7 +27,7 @@ Install and test
 Use ``py313`` or ``py314`` for other Python versions, or ``pixi run test-pyvers`` for all.
 The ``runtime`` environment has no test tools. To start the notebooks::
 
-    pixi run --frozen -e runtime start-notebook
+    pixi run --frozen -e runtime start
 
 To install into Geoscience ANALYST, see `geoapps-install <https://github.com/MiraGeoscience/geoapps-install>`_.
 
@@ -68,8 +62,8 @@ Keep ``pyproject.toml``, ``pixi.toml`` and ``recipe.yaml`` aligned, then run ``p
 (or ``pixi update``) and commit ``pixi.lock``.
 
 Mira packages are under the ``mira-pypi`` feature: use git sources on development branches,
-and published versions for releases. ``tests/pixi_lock_test.py`` checks that only these
-packages come from PyPI; everything else must come from Conda.
+and published versions for releases. Only these packages come from PyPI;
+everything else must come from Conda.
 
 Git hooks
 ^^^^^^^^^
