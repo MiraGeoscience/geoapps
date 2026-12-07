@@ -3,7 +3,6 @@ schema_version: 1
 context:
   name: "geoapps"
   python_min: "3.12"
-  # Extract version from auto-generated _version.json
   version: "${{ load_from_file('_version.json').version | trim }}"
   module_name: ${{ name|lower|replace("-", "_") }}
 
@@ -62,7 +61,7 @@ requirements:
     - scipy 1.17.*
     - tqdm >=4.66.1, 4.*
     - trimesh >=4.1.3, 4.1.*
-    # Dash and related dependencies
+    # Dash
     - dash >=3.4.0, 3.*
     - dash-ag-grid >=32.3.1, 32.*
     - dash-bootstrap-components >=2.0.3, 2.*
@@ -73,7 +72,6 @@ requirements:
     - waitress >=3.0.2, 3.*
   run_constraints:
     - __glibc >=2.17
-    - pywebview 6.*
     - bokeh 3.6.*
     - geoana 0.8.*
     - h5py >=3.15.1, 3.15.*
@@ -83,10 +81,14 @@ requirements:
     - psutil >=7.2.2, 7.2.*
     - pymatsolver 0.3.*
     - zarr >=2.14.2, 2.14.*
-    # Legacy compatibility minimum, not a security fix; Mira SimPEG requires >=0.3.3.
     - fsspec >=2022.0
-    # Security floors for transitive dependencies:
-    - certifi >=2026.10.19  # GHSA-6q48-6c7w-9gw2 (recommends certifi 2026.10.19+, no CVE assigned)
+    # Optional
+    - pywebview 6.*
+    - fiona >=1.10.1, 1.10.*  # Coordinate Transformation and Export apps
+    - gdal >=3.13.3, 3.13.*  # idem
+    - shapely >=2.2.0, 2.2.*  # idem
+    # Security floors
+    - certifi >=2026.10.19  # GHSA-6q48-6c7w-9gw2
     - msgpack-python >=1.2.3  # GHSA-j586-36cw-2gc2
     - pillow >=13.0.0  # GHSA-wqgw-9xfh-qf2g
     - setuptools >=84.1.0  # GHSA-xmj3-9gf7-h52w

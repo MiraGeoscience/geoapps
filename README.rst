@@ -71,25 +71,19 @@ Installation
 Install with Pixi
 -----------------
 
-Use `Pixi <https://pixi.sh/>`_ 0.84.2 to install the locked Conda and PyPI
-dependencies. Install external `uv <https://docs.astral.sh/uv/>`_ and keep both
-commands on ``PATH``. Authenticate with ``pixi auth login mirageoscienceltd.jfrog.io``
-using your own Artifactory credentials (see `README-dev.rst`_), then, from the root
-of the sources, install the locked runtime environment and the local package with::
+With `Pixi <https://pixi.sh/>`_ and `uv <https://docs.astral.sh/uv/>`_ on ``PATH``,
+from the root of the sources (see `README-dev.rst`_ for authentication)::
 
     pixi run --frozen --environment runtime install
 
-The package is installed in editable mode. Keep the source directory in place.
-
-To start the applications, execute the **Start_applications.bat** file, or run::
-
-    pixi run --frozen --environment runtime start-notebook
+Keep the source folder in place (editable install).
+Start the applications with **Start_applications.bat**.
 
 Install with PyPI
 -----------------
 
-You should not install the package directly with ``pip``, as the app requires conda packages to run.
-Still, you can install it in a conda environment without its dependencies (``--no-deps``).
+The app requires conda packages: only install it with ``pip --no-deps``, in an environment
+that already provides the dependencies.
 
 From PyPI
 ~~~~~~~~~
@@ -118,7 +112,7 @@ Or to install the latest changes available on a given Git branch::
     on not merely reinstall the same version.
 
     The option ``--no-deps`` is used to avoid installing the dependencies with pip,
-    as they are expected to be already installed in the **Conda environment**.
+    as they are already installed in the **Conda environment**.
 
 Setup for development
 ^^^^^^^^^^^^^^^^^^^^^

@@ -13,22 +13,17 @@ Installation
 Install with Pixi
 -----------------
 
-Install `Pixi <https://pixi.sh/>`_ version 0.84.2 or newer and external
-`uv <https://docs.astral.sh/uv/>`_, with both commands on ``PATH``, and clone the repository.
-From the checkout, install the locked runtime and the local package with::
+With `Pixi <https://pixi.sh/>`_ and `uv <https://docs.astral.sh/uv/>`_ on ``PATH``,
+from a clone of the repository::
 
     pixi run --frozen --environment runtime install
-
-The package is installed in editable mode. Keep the source directory in place.
 
 
 Install with PyPI
 -----------------
 
-You should not install the package from PyPI, as the app requires conda packages to run.
-Still, you can install it in a conda environment without its dependencies (``--no-deps``).
-
-To install the **geoapps** package published on PyPI::
+The app requires conda packages: only install it with ``--no-deps``, in an environment
+that already provides the dependencies::
 
     $ pip install -U --no-deps geoapps
 

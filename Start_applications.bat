@@ -1,5 +1,4 @@
-:: Starts the geoapps notebook applications from the locked Pixi runtime environment.
-:: Requires Pixi and uv on PATH (see README.rst).
+:: Starts the geoapps notebooks. Requires Pixi and uv on PATH.
 
 @echo off
 setlocal EnableDelayedExpansion

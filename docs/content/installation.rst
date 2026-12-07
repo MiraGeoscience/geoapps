@@ -9,12 +9,8 @@ Installation
 Install Pixi
 ~~~~~~~~~~~~
 
-Install `Pixi <https://pixi.sh/>`_ (version 0.84.2 or newer) and
-`uv <https://docs.astral.sh/uv/>`_, and make sure both commands are available on your ``PATH``.
-
-.. note:: Pixi installs all the dependencies of **geoapps** from the conda-forge repository,
-    which has no restriction for commercial use. No Conda distribution (Miniforge, Anaconda, ...)
-    is needed.
+Install `Pixi <https://pixi.sh/>`_ and `uv <https://docs.astral.sh/uv/>`_, both on your ``PATH``.
+No Conda distribution is needed.
 
 Download the latest geoapps
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -34,13 +30,9 @@ Extract the package to your drive, preferably an SSD if available.
 Install the environment
 ~~~~~~~~~~~~~~~~~~~~~~~
 
-From a command prompt at the root of the extracted folder, run::
+From a command prompt in the extracted folder, install or update with::
 
     $ pixi run --frozen --environment runtime install
-
-The same command can be used to install or update **geoapps**.
-Pixi creates a dedicated environment inside the ``.pixi`` folder of the extracted package,
-to prevent conflicts with other software that may rely on Python.
 
 
 Running the applications
@@ -65,8 +57,7 @@ You should see the index page displayed in your default browser.
 From PyPI
 ---------
 
-The **geoapps** can also be installed directly from PyPI without its dependencies,
-in an environment that already provides them::
+**geoapps** can also be installed from PyPI, in an environment that already provides its dependencies::
 
     $ pip install --no-deps geoapps
 
@@ -75,10 +66,7 @@ latest GitHub ``develop`` branch::
 
     $ pip install --no-deps git+https://github.com/MiraGeoscience/geoapps.git@develop
 
-To work with **geoapps** source code in development, clone the repository from GitHub
-and follow the instructions of the `README-dev.rst <https://github.com/MiraGeoscience/geoapps/blob/develop/README-dev.rst>`_ file::
-
-    $ git clone https://github.com/MiraGeoscience/geoapps.git
+For development, see `README-dev.rst <https://github.com/MiraGeoscience/geoapps/blob/develop/README-dev.rst>`_.
 
 .. note:: The Jupyter-Notebook applications can be `downloaded from source <https://github.com/MiraGeoscience/geoapps/archive/develop.zip>`_ :
 
