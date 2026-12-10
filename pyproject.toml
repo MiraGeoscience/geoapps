@@ -33,13 +33,13 @@ maintainers = [
 
 dependencies = [
     # Mira packages
-    "geoh5py>=0.14.0b1,==0.14.*",
-    "grid-apps>=0.3.0b1,==0.3.*",
-    "geoapps-utils>=0.8.0b1,==0.8.*",
-    "mira-simpeg[dask]>=0.26.0.1b2,==0.26.0.*",
-    "curve-apps>=0.5.0b2,==0.5.*",
+    "geoh5py>=0.14.0rc1,==0.14.*",
+    "grid-apps>=0.3.0rc1,==0.3.*",
+    "geoapps-utils>=0.8.0rc1,==0.8.*",
+    "mira-simpeg[dask]>=0.26.0.1rc1,==0.26.0.*",
+    "curve-apps>=0.5.0rc1,==0.5.*",
     "surface-apps>=0.2.0b2,==0.2.*",
-    "simpeg-drivers>=0.6.0b3,==0.6.*",
+    "simpeg-drivers>=0.6.0rc1,==0.6.*",
     # other direct dependencies
     "dask==2026.1.*",
     "discretize==0.12.*",

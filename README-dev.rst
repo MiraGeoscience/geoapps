@@ -8,7 +8,7 @@ Setup for development
 Prerequisites
 ^^^^^^^^^^^^^
 
-* `Pixi <https://pixi.sh/>`_ 0.84.2 and `uv <https://docs.astral.sh/uv/>`_, both on ``PATH``.
+* `Pixi <https://pixi.sh/>`_ 0.86.0 and `uv <https://docs.astral.sh/uv/>`_, both on ``PATH``.
 * `Git LFS <https://git-lfs.com/>`_.
 * `prek <https://prek.j178.dev/>`_ for the Git hooks.
 

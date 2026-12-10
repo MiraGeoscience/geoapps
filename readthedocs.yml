@@ -12,8 +12,8 @@ build:
       - git lfs pull
     create_environment:
       - asdf plugin add pixi
-      - asdf install pixi 0.84.2
-      - asdf global pixi 0.84.2
+      - asdf install pixi 0.86.0
+      - asdf global pixi 0.86.0
       - asdf plugin add uv https://github.com/asdf-community/asdf-uv.git
       - asdf install uv 0.13.8
       - asdf global uv 0.13.8

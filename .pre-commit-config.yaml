@@ -49,18 +49,24 @@ repos:
     -   id: relint
         args: [-W]  # to fail on warnings
 -   repo: https://github.com/MiraGeoscience/pre-commit-hooks
-    rev: v1.1.0
+    rev: 4e65c0c1905f8de5552a5b43c3299d6b8600cd4a
     hooks:
     -   id: check-copyright
         files: (^package\.rst|^LICENSE|^README(|-dev)\.rst|\.py|\.pyi)$
         exclude: (^\.|^docs/)
+    -   id: check-recipe
+    -   id: check-pixi-lock
+        args:
+        -   --pypi-feature=mira-pypi
+        -   --conda-feature=conda-rt
+        -   --strict-pypi
     -   id: prepare-commit-msg
     -   id: check-commit-msg
 -   repo: local
     hooks:
     -   id: pylint
         name: pylint
-        entry: pixi run --frozen -e lint lint
+        entry: pixi run --as-is -e lint lint
         language: system
         require_serial: true  # pylint does its own parallelism
         types: [python]

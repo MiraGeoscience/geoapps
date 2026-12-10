@@ -1,6 +1,6 @@
 [workspace]
 name = "geoapps"
-requires-pixi = ">=0.84.2"
+requires-pixi = ">=0.86.0"
 channels = ["https://repo.prefix.dev/conda-forge"]
 platforms = ["win-64", "linux-64"]
 
@@ -62,19 +62,19 @@ waitress = ">=3.0.2, 3.*"
 # see feature "mira-pypi"
 
 [feature.mira-pypi.pypi-dependencies]
-# geoh5py = ">=0.14.0b1,==0.14.*"
+# geoh5py = ">=0.14.0rc1,==0.14.*"
 geoh5py = { git = "https://github.com/MiraGeoscience/geoh5py.git", rev = "release/ga-4.9" }
-# grid-apps = ">=0.3.0b1,==0.3.*"
+# grid-apps = ">=0.3.0rc1,==0.3.*"
 grid-apps = { git = "https://github.com/MiraGeoscience/grid-apps.git", rev = "release/ga-4.9" }
-# geoapps-utils = ">=0.8.0b1,==0.8.*"
+# geoapps-utils = ">=0.8.0rc1,==0.8.*"
 geoapps-utils = { git = "https://github.com/MiraGeoscience/geoapps-utils.git", rev = "release/ga-4.9" }
-# mira-simpeg = { version = ">=0.26.0.1b2,==0.26.0.*", extras = ["dask"] }
+# mira-simpeg = { version = ">=0.26.0.1rc1,==0.26.0.*", extras = ["dask"] }
 mira-simpeg = { git = "https://github.com/MiraGeoscience/simpeg.git", rev = "release/ga-4.9", extras = ["dask"] }
-# curve-apps = ">=0.5.0b2,==0.5.*"
+# curve-apps = ">=0.5.0rc1,==0.5.*"
 curve-apps = { git = "https://github.com/MiraGeoscience/curve-apps.git", rev = "release/ga-4.9" }
 # surface-apps = ">=0.2.0b2,==0.2.*"
 surface-apps = { git = "https://github.com/MiraGeoscience/surface-apps.git", rev = "release/ga-4.9" }
-# simpeg-drivers = ">=0.6.0b3,==0.6.*"
+# simpeg-drivers = ">=0.6.0rc1,==0.6.*"
 simpeg-drivers = { git = "https://github.com/MiraGeoscience/simpeg-drivers.git", rev = "release/ga-4.9" }
 
 [environments]
@@ -91,6 +91,7 @@ docs ={ features = ["py314", "docs"], no-default-feature = true }
 
 [constraints]
 # Security floors
+python = ">=3.12.16,<3.13|>=3.13.18,<3.14|>=3.14.10"  # CVE-2026-115557
 certifi = ">=2026.10.19"  # GHSA-6q48-6c7w-9gw2
 msgpack-python = ">=1.2.3, 1.*"  # GHSA-j586-36cw-2gc2
 setuptools = ">=84.1.0"  # GHSA-xmj3-9gf7-h52w
