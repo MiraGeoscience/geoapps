@@ -1,14 +1,15 @@
+:: Starts the geoapps notebooks. Requires Pixi on PATH.
+
 @echo off
 setlocal EnableDelayedExpansion
 
-call "%~dp0get_conda_exec.bat"
-if !errorlevel! neq 0 (
+pushd "%~dp0"
+pixi run --frozen --environment runtime start
+set "EXIT_CODE=!errorlevel!"
+popd
+
+if !EXIT_CODE! neq 0 (
+  echo "** ERROR: Failed to start geoapps **"
   pause
-  exit /B !errorlevel!
 )
-
-set ENV_NAME=geoapps
-
-set MY_CONDA=!MY_CONDA_EXE:"=!
-call "!MY_CONDA!" run --live-stream -n %ENV_NAME% python -m geoapps.scripts.start_notebook
-cmd /k "!MY_CONDA!" activate %ENV_NAME%
+exit /B %EXIT_CODE%

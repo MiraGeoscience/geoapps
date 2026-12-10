@@ -17,35 +17,59 @@ on:
       - feature/**
       - hotfix/**
 
+permissions: {}
+
 concurrency:
-  group: ${{ github.workflow }}-${{ github.head_ref || github.run_id }}
+  group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  PIXI_VERSION: 'v0.86.0'
+
 jobs:
+  pixi-options:
+    name: Set pixi version
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.set-pixi-version.outputs.version }}
+    steps:
+      - id: set-pixi-version
+        run: echo "version=${{ env.PIXI_VERSION }}" >> $GITHUB_OUTPUT
   call-workflow-static-analysis:
     name: Static analysis
+    needs: pixi-options
+    uses: MiraGeoscience/CI-tools/.github/workflows/reusable-python-static_analysis.yml@4a000ba323d8818b874c907dd7cfb3b29960cba4 # v4.1.0
     permissions:
       contents: read
       pull-requests: read
-    uses: MiraGeoscience/CI-tools/.github/workflows/reusable-python-static_analysis.yml@v3
     with:
-      package-manager: 'conda'
+      package-manager: 'pixi'
       app-name: 'geoapps'
       python-version: '3.12'
-
+      pixi-version: ${{ needs.pixi-options.outputs.version }}
+      pixi-environment: 'lint'
+    secrets:
+      JFROG_ARTIFACTORY_URL: ${{ secrets.JFROG_ARTIFACTORY_URL }}
+      JFROG_ARTIFACTORY_TOKEN: ${{ secrets.JFROG_ARTIFACTORY_TOKEN }}
   call-workflow-pytest:
     name: Pytest
+    needs: pixi-options
+    uses: MiraGeoscience/CI-tools/.github/workflows/reusable-python-pytest.yml@4a000ba323d8818b874c907dd7cfb3b29960cba4 # v4.1.0
     permissions:
       contents: read
       pull-requests: read
-    uses: MiraGeoscience/CI-tools/.github/workflows/reusable-python-pytest.yml@v3
     with:
-      package-manager: 'conda'
-      python-versions: '["3.12", "3.13"]'
+      package-manager: 'pixi'
+      python-versions: '["3.12", "3.13", "3.14"]'
+      pixi-version: ${{ needs.pixi-options.outputs.version }}
+      pixi-setup-task: 'install'
       os: '["ubuntu-latest", "windows-latest"]'
       lfs: true
       cache-number: 1
       codecov-reference-python-version: '3.12'
       codecov-reference-os: '["windows-latest"]'
+      timeout-minutes: 40
     secrets:
+      JFROG_ARTIFACTORY_URL: ${{ secrets.JFROG_ARTIFACTORY_URL }}
+      JFROG_ARTIFACTORY_TOKEN: ${{ secrets.JFROG_ARTIFACTORY_TOKEN }}
       CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}

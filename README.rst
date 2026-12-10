@@ -66,58 +66,21 @@ Current sponsors
 
 Installation
 ^^^^^^^^^^^^
-**geoapps** is currently written for Python 3.12.
+**geoapps** is currently written for Python 3.12 or higher.
 
-Install Conda
--------------
+Install with Pixi
+-----------------
 
-To install **geoapps**, you need to install **Conda** first.
+With `Pixi <https://pixi.sh/>`_ on ``PATH``, from the root of the sources,
+start the applications with **Start_applications.bat**, or::
 
-We recommend to install **Conda** using `miniforge`_.
+    pixi run --frozen --environment runtime start
 
-.. _miniforge: https://github.com/conda-forge/miniforge
+Install with PyPI
+-----------------
 
-Quick installation
--------------------
-
-To install (or re-install) a conda environment to run **geoapps**, simply execute the **install.bat** file.
-
-To install in editable mode, so that changes in the source code are immediately reflected in the
-running application, execute with the ``-e`` option: ``install.bat -e``.
-
-.. warning::
-
-    In editable mode, the source folder must not be moved or deleted after installation.
-
-
-Manual installation
--------------------
-
-You should not install the package directly with ``pip``, as the app requires conda packages to run.
-
-First create a Conda environment with all the required dependencies,
-then activate it and install the package in this environment using
-``pip install --no-deps ...``
-
-See instructions below for more details and options.
-
-Prepare a Conda environment with dependencies
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-You can create a Conda environment with all the required dependencies ``conda`` and the ``.lock``
-files from a conda prompt::
-
-    $ conda env create --solver libmamba -n geoapps -f environments/[the_desired_env].lock.yml
-
-.. note::
-
-    The package itself is not install yet in the Conda environment. See following instructions.
-
-.. warning::
-
-    All the following ``pip`` commands are meant to be executed in the Conda environment you just created.
-    Activate it with::
-
-    $ conda activate geoapps
+The app requires conda packages: only install it with ``pip --no-deps``, in an environment
+that already provides the dependencies.
 
 From PyPI
 ~~~~~~~~~
@@ -146,24 +109,7 @@ Or to install the latest changes available on a given Git branch::
     on not merely reinstall the same version.
 
     The option ``--no-deps`` is used to avoid installing the dependencies with pip,
-    as they have dependencies are already installed within the **Conda environment**.
-
-From a local copy of the sources
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-If you have a git clone of the package sources locally, you can install **geoapps** from the
-local copy of the sources. At the root of the sources, you will find a ``pyproject.toml`` file.
-
-Change directory to the root of the sources::
-
-    $ cd path/to/project_folder_with_pyproject_toml
-
-Then run::
-
-    $ pip install --no-deps -U --force-reinstall .
-
-Or in **editable mode**, so that you can edit the sources and see the effect immediately at runtime::
-
-    $ pip install --no-deps -U --force-reinstall -e .
+    as they are already installed in the **Conda environment**.
 
 Setup for development
 ^^^^^^^^^^^^^^^^^^^^^

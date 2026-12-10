@@ -1,37 +1,87 @@
-[tool.poetry]
-name = "geoapps"
-version = "0.13.0-alpha.1"
-license = "MIT"
-description = "Open-sourced Applications in Geoscience"
-authors = ["Mira Geoscience <support@mirageoscience.com>"]
-maintainers = [
-    "Benjamin Kary <benjamink@mirageoscience.com>",
-    "Dominique Fournier <dominiquef@mirageoscience.com>",
+[build-system]
+requires = [
+  "poetry-core >=2.2.1",
+  "poetry-dynamic-versioning >=1.9.1, ==1.*",
+  # list dependencies to work with PIP_NO_DEPS=1
+  "MarkupSafe >=2.0",
+  "dunamai >=1.25, ==1.*",
+  "jinja2 ==3.*",
+  "packaging >=24.0",
+  "tomlkit >=0.13",
 ]
+build-backend = "poetry_dynamic_versioning.backend"
+
+
+[project]
+name = "geoapps"
+requires-python = ">=3.12, <3.15"
+
+description = "Open-sourced Applications in Geoscience"
+license = "MIT"
+license-files = [
+    "LICENSE",
+    "docs/THIRD_PARTY_SOFTWARE.rst",
+]
+keywords = ["geology", "geophysics", "earth sciences"]
+readme = "package.rst"
+dynamic = ["version", "classifiers"]
+authors = [{ name = "Mira Geoscience", email = "support@mirageoscience.com" }]
+maintainers = [
+  { name = "Benjamin Kary", email = "benjamink@mirageoscience.com" },
+  { name = "Dominique Fournier", email = "dominiquef@mirageoscience.com" },
+]
+
+dependencies = [
+    # Mira packages
+    "geoh5py>=0.14.0rc1,==0.14.*",
+    "grid-apps>=0.3.0rc1,==0.3.*",
+    "geoapps-utils>=0.8.0rc1,==0.8.*",
+    "mira-simpeg[dask]>=0.26.0.1rc1,==0.26.0.*",
+    "curve-apps>=0.5.0rc1,==0.5.*",
+    "surface-apps>=0.2.0b2,==0.2.*",
+    "simpeg-drivers>=0.6.0rc1,==0.6.*",
+    # other direct dependencies
+    "dask==2026.1.*",
+    "discretize==0.12.*",
+    "distributed==2026.1.*",
+    "ipyfilechooser==0.6.*",
+    "ipywidgets>=8.1.8,==8.1.*",
+    "matplotlib>=3.10.4,==3.10.*",
+    "notebook>=7.5.7,==7.5.*",
+    "numpy>=2.4.2,==2.4.*",
+    "openpyxl>=3.1.2,==3.*",
+    "pandas>=2.3.3,==2.*",
+    "pydantic==2.12.*",
+    "rtree==1.4.*",
+    "scikit-learn==1.8.*",
+    "scipy==1.17.*",
+    "tqdm>=4.66.1,==4.*",
+    "trimesh>=4.1.3,==4.1.*",
+    # Simpeg solvers
+    "pydiso>=0.3.1,==0.3.*",
+    "python-mumps==0.0.6.*",
+    # Dash
+    "dash>=3.4.0,==3.*",
+    "dash-ag-grid>=32.3.1,==32.*",
+    "dash-bootstrap-components>=2.0.3,==2.*",
+    "dash-daq==0.6.*",
+    "waitress>=3.0.2,==3.*",
+]
+
+[project.optional-dependencies]
+webview = ["pywebview==6.*"]
+
+[project.urls]
 repository = "https://github.com/MiraGeoscience/geoapps"
 documentation = "https://mirageoscience-geoapps.readthedocs-hosted.com/"
 homepage = "https://www.mirageoscience.com/mining-industry-software/python-integration/"
-readme = "package.rst"
 
-packages = [
-    { include = "geoapps" },
-    { include = "geoapps-assets" },
-]
-exclude = [
-    "geoapps-assets/**/*.geoh5",
-    "geoapps-assets/uijson/**",
-]
+[project.scripts]
+start_notebook = "geoapps.scripts.start_notebook:main"
 
-include = [
-    { path = "COPYING" },
-    { path = "COPYING.LESSER" },
-    { path = "LICENSE" },
-    { path = "README.rst" },
-    { path = "THIRD_PARTY_SOFTWARE.rst" },
-    { path = "docs/**/THIRD_PARTY_SOFTWARE.rst" },
-]
+[tool.poetry]
+requires-poetry = ">=2.2.0,<3.0"
 
-keywords = ["geology", "geophysics", "earth sciences"]
 classifiers = [
     "Development Status :: 4 - Beta",
     "Intended Audience :: Science/Research",
@@ -46,119 +96,50 @@ classifiers = [
     "Natural Language :: English",
 ]
 
-[tool.poetry.scripts]
-start_notebook = { callable = "geoapps.scripts.start_notebook:main", extras = ["apps"] }
-
-[tool.poetry.dependencies]
-dask = "~2026.1.0"  # also in simpeg[dask]
-discretize = "~0.12.0"  # also in simpeg, grid-apps
-distributed = "~2026.1.0"  # for dask[distributed]
-ipywidgets = "~8.1.8"
-ipyfilechooser = "~0.6.0"
-matplotlib = "~3.10.4"  # also in geoapps-utils
-notebook = "~7.5.7"
-numpy = "~2.4.2"
-openpyxl = "^3.1.2"
-pandas = "^2.3.1"
-pydantic = "~2.12.0"  # also in geoh5py, curve-apps, geoapps-utils
-pydiso = "~0.2.0"
-python-mumps = "0.0.6.*"
-rtree = "~1.4.0"
-scikit-learn = "~1.8.0"
-scipy = "~1.17.0"
-tqdm = "^4.66.1"
-trimesh = "~4.1.3"
-
-dash = "^3.4.0"
-dash-ag-grid = "^32.3.1"
-dash-bootstrap-components = "^2.0.3"
-dash-daq = "0.6.*"
-waitress = "^3.0.2"
-dash-core-components = "2.*"
-dash-html-components = "2.*"
-dash-table = "5.*"
-
-## For a native GUI window
-#-------------------------
-
-## pip dependencies from Git repositories
-#----------------------------------------
-#geoh5py = {version = ">=0.12.0b5, <0.13.dev", source = "pypi", allow-prereleases = true}
-geoh5py = {git = "https://github.com/MiraGeoscience/geoh5py.git", rev = "release/ga-4.9"}
-
-#grid-apps = {version = ">=0.1.0b1, <0.2.dev", source = "pypi", allow-prereleases = true}
-grid-apps = {git = "https://github.com/MiraGeoscience/grid-apps.git", rev = "release/ga-4.9"}
-
-#geoapps-utils = {version = ">=0.6.0b2, <0.7.dev", source = "pypi", allow-prereleases = true}
-geoapps-utils = {git = "https://github.com/MiraGeoscience/geoapps-utils.git", rev = "release/ga-4.9"}
-
-#mira-simpeg = {version = ">=0.23.0.2b1, <0.23.1.dev", source="pypi", allow-prereleases = true, extras = ["dask"]}
-mira-simpeg = {git = "https://github.com/MiraGeoscience/simpeg.git", rev = "release/ga-4.9", extras = ["dask"]}
-
-#curve-apps = {version = ">=0.3.0b4, <0.4.0a.dev", source = "pypi", allow-prereleases = true}
-curve-apps = {git = "https://github.com/MiraGeoscience/curve-apps.git", rev = "release/ga-4.9"}
-
-#surface-apps = {version = ">=0.1.0rc1, <0.2.0a.dev", source = "pypi", allow-prereleases = true}
-surface-apps = {git = "https://github.com/MiraGeoscience/surface-apps.git", rev = "release/ga-4.9"}
-
-#simpeg-drivers = {version = ">=0.4.0b2, <0.5.0a.dev", source = "pypi", allow-prereleases = true}
-simpeg-drivers = {git = "https://github.com/MiraGeoscience/simpeg-drivers.git", rev = "release/ga-4.9"}
-
-
-## about pip dependencies
-# to be specified to work with conda-lock
-# - from PyPI: my_package = { version = "1.2.3", source = "pypi" }
-# - from URL: !!! no actual lock, as tag or branch can move and installation will fetch current !!!
-#   - for a tag:   my_package = { url = "https://github.com/ORGANISATION/REPO/archive/refs/tags/TAG.tar.gz" }
-#   - for a branch: my_package = { url = "https://github.com/ORGANISATION/REPO/archive/refs/heads/BRANCH.tar.gz" }
-# - to actually lock on a revision: my_package = { git = "https://github.com/ORGANISATION/REPO.git", rev = "GIT_REV" }
-#   (where rev value is a tag, a branch name or a commit hash). Can also use ``branch`` or ``tag`` instead of ``rev``
-[project.optional-dependencies]
-# not in conda, to be installed through pip only
-webview = ["pywebview>=6.0,<7.0", "bottle", "proxy-tools", "pythonnet"]
-
-
-[tool.conda-lock.dependencies]
-libblas = "*=*mkl"  # because simpeg already brings in the MKL
-widgetsnbextension = "*"
-jupyterlab = ">=4.3.0"
-jupyter_server = ">=2.15.0"
-jupyter_client = ">=8.6.0"
-
-## indirect dependencies, forcing them here for installation through Conda not pip
-#---------------------------------------------------------------------------------
-bokeh = "3.6.*"   # optional, for dask reporting
-fsspec = ">=2022.0"  # from simpeg[dask]
-geoana = "0.8.*"  # from simpeg
-h5py = ">=3.15.1, 3.*"  # from geoh5py
-pillow = ">=12.1.0, 12.*"  # from geoh5py
-psutil = ">=7.2.2, 7.2.*"  # from geoh5py
-pymatsolver = "0.3.*"  # from simpeg
-zarr = ">=2.14.2, 2.14.*"  # from simpeg[dask]
-
-[tool.poetry.group.dev.dependencies]
-Pygments = "*"
-jupyter-book = "^1.0"
-jupytext = "^1.14"
-pylint = "*"
-pytest = "*"
-pytest-cov = "*"
-readthedocs-sphinx-ext = "*"
-semver = "*"
-sphinx = "^5.0"
-tomli = "*"
-
-[tool.poetry.extras]
-webview = [
-    "pywebview",
-    "bottle",
-    "proxy-tools",
-    "pythonnet",
+packages = [
+    { include = "geoapps" },
+    { include = "geoapps-assets" },
+]
+exclude = [
+    "geoapps-assets/**/*.geoh5",
+    "geoapps-assets/uijson/**",
 ]
 
-[tool.conda-lock]
-platforms = ['win-64', 'linux-64']
-channels = ['conda-forge']
+include = [
+    { path = "geoapps/_version.py", format = ["sdist", "wheel"] },
+    { path = "README.rst", format = "sdist" },
+]
+version = "0.0.0.dev0"
+
+[tool.poetry.requires-plugins]
+poetry-dynamic-versioning = { version = ">=1.9.1, 1.*", extras = ["plugin"] }
+
+[tool.poetry-dynamic-versioning]
+bump = true
+enable = true
+fix-shallow-repository = true
+strict = true
+style = "pep440"
+vcs = "git"
+
+[tool.poetry-dynamic-versioning.substitution]
+files = ["geoapps/_version.py", "_version.json"]
+patterns = [
+    '''(^__version__\s*(?::.*?)?=\s*['"])[^'"]*(['"])''',
+    '''(^{\s*"version"\s*:\s*")[^"]*("\s*})''',
+]
+
+[tool.poetry-dynamic-versioning.files."geoapps/_version.py"]
+persistent-substitution = true
+initial-content = """
+  __version__ = "0.0.0.dev0"
+"""
+
+[tool.poetry-dynamic-versioning.files."_version.json"]
+persistent-substitution = true
+initial-content = """
+{ "version": "0.0.0.dev0" }
+"""
 
 [tool.ruff]
 target-version = "py312"
@@ -245,6 +226,58 @@ fail_under = 35
 skip_empty = true
 skip_covered = true
 
-[build-system]
-requires = ["poetry-core>=1.0.0", "setuptools"]
-build-backend = "poetry.core.masonry.api"
+[tool.pylint.main]
+extension-pkg-allow-list = ["numpy", "scipy"]
+fail-on = ["F", "E", "W"]
+fail-under = 5
+jobs = 0
+py-version = "3.12"
+
+[tool.pylint.basic]
+good-names = ["i", "j", "k", "x", "y", "z", "ex", "Run", "id", "_"]
+
+[tool.pylint.classes]
+defining-attr-methods = ["__init__", "__new__", "setUp", "__post_init__"]
+exclude-protected = ["_asdict", "_fields", "_replace", "_source", "_make"]
+valid-metaclass-classmethod-first-arg = ["cls"]
+
+[tool.pylint.design]
+max-args = 9  # as long as not hitting too-many-positional-arguments
+max-attributes = 15
+max-bool-expr = 6
+max-branches = 13
+max-locals = 15
+max-public-methods = 20
+max-statements = 65
+min-public-methods = 2
+
+[tool.pylint.format]
+max-line-length = 100
+
+[tool.pylint.imports]
+deprecated-modules = ["optparse", "tkinter.tix"]
+
+[tool.pylint."messages control"]
+disable = [
+    "raw-checker-failed",
+    "bad-inline-option",
+    "locally-disabled",
+    "file-ignored",
+    "suppressed-message",
+    "useless-suppression",
+    "deprecated-pragma",
+    "use-symbolic-message-instead",
+    "missing-module-docstring",
+    "missing-function-docstring",
+    "missing-class-docstring",
+    "fixme",
+    "R",  # TODO: re-enable
+    "C",  # TODO: re-enable
+]
+enable = ["c-extension-no-member"]
+
+[tool.pylint.similarities]
+min-similarity-lines = 4
+
+[tool.pylint.typecheck]
+generated-members = ["scipy.spatial._qhull.Delaunay.*"]
