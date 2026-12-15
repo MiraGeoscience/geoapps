@@ -40,7 +40,7 @@ requirements:
     - grid-apps >=0.3.0rc1, 0.3.*
     - mira-simpeg >=0.26.0.1rc1, 0.26.0.*
     - simpeg-drivers >=0.6.0rc1, 0.6.*
-    - surface-apps >=0.2.0b2, 0.2.*
+    - surface-apps >=0.2.0rc1, 0.2.*
 
     # other direct dependencies
     - dask-core 2026.1.*

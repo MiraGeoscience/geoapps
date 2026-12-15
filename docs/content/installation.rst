@@ -6,12 +6,6 @@ Whether you are a developer or an end-user, this page will help you get started 
 Installation
 ------------
 
-Install Pixi
-~~~~~~~~~~~~
-
-Install `Pixi <https://pixi.sh/>`_ and keep it on your ``PATH``.
-No Conda distribution is needed.
-
 Download the latest geoapps
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -22,22 +16,19 @@ Extract the package to your drive (SSD if available)
 
 Extract the package to your drive, preferably an SSD if available.
 
-.. figure:: ../images/extract.png
-    :align: center
-    :width: 50%
-
-
 Running the applications
 ------------------------
-Run ``Start_Applications.bat``, or from a command prompt in the extracted folder::
+Run ``Start_applications.bat`` from the extracted folder. It:
+
+#. checks that `Pixi <https://pixi.sh/>`_ is on your ``PATH``, and otherwise offers to download
+   and install it (``ensure-pixi.bat``, with checksum verification);
+#. installs the required packages in a local environment under ``.pixi`` (first run only);
+#. starts the applications.
+
+No Conda distribution is needed. If Pixi was just installed, open a new terminal or run the batch file again.
+If you already have Pixi, you can instead run from a command prompt in the extracted folder::
 
     $ pixi run --frozen --environment runtime start
-
-The first run installs the required packages.
-
-.. figure:: ../images/run_applications.png
-    :align: center
-    :width: 50%
 
 You should see the index page displayed in your default browser.
 
@@ -52,9 +43,12 @@ From PyPI
 ---------
 
 **geoapps** is also published on PyPI. You should not install it from PyPI alone,
-as the app requires conda packages to run.
-Still, you can install it in a conda environment without its dependencies (``--no-deps``)::
+as the app requires Conda packages to run properly.
+Still, you can install it in an existing Conda environment prepared for geoapps, without its dependencies (``--no-deps``)::
 
     $ pip install -U --no-deps geoapps
+    $ pip check
+
+``pip check`` reports any missing or incompatible dependencies.
 
 For development, see `README-dev.rst <https://github.com/MiraGeoscience/geoapps/blob/develop/README-dev.rst>`_.

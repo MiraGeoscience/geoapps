@@ -1,11 +1,15 @@
-:: Starts the geoapps notebooks. Requires Pixi on PATH.
+:: Starts the geoapps notebooks, installing Pixi first if needed.
 
 @echo off
 setlocal EnableDelayedExpansion
 
 pushd "%~dp0"
-pixi run --frozen --environment runtime start
+call ensure-pixi.bat
 set "EXIT_CODE=!errorlevel!"
+if !EXIT_CODE! equ 0 (
+  pixi run --frozen --environment runtime start
+  set "EXIT_CODE=!errorlevel!"
+)
 popd
 
 if !EXIT_CODE! neq 0 (

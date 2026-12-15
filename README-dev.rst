@@ -8,7 +8,7 @@ Setup for development
 Prerequisites
 ^^^^^^^^^^^^^
 
-* `Pixi <https://pixi.sh/>`_ 0.86.0 and `uv <https://docs.astral.sh/uv/>`_, both on ``PATH``.
+* `Pixi <https://pixi.sh/>`_ and `uv <https://docs.astral.sh/uv/>`_, both on ``PATH``.
 * `Git LFS <https://git-lfs.com/>`_.
 * `prek <https://prek.j178.dev/>`_ for the Git hooks.
 
@@ -20,14 +20,13 @@ Install and test
 
 ::
 
-    pixi install --locked -e py312
-    pixi run --frozen -e py312 install
-    pixi run --frozen -e py312 test
+    pixi install -e py312
+    pixi run -e py312 test
 
 Use ``py313`` or ``py314`` for other Python versions, or ``pixi run test-pyvers`` for all.
 The ``runtime`` environment has no test tools. To start the notebooks::
 
-    pixi run --frozen -e runtime start
+    pixi run -e runtime start
 
 To install into Geoscience ANALYST, see `geoapps-install <https://github.com/MiraGeoscience/geoapps-install>`_.
 
@@ -74,6 +73,7 @@ Git hooks
     prek run --all-files
 
 Commit messages must reference the JIRA issue of the branch.
+
 Pylint runs in the ``lint`` environment, which adds the optional ``gdal``, ``fiona``
 and ``shapely``::
 
