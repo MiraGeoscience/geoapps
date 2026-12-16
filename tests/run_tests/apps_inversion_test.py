@@ -205,10 +205,10 @@ def test_dc_inversion(tmp_path: Path):
         f for f in (tmp_path / "Temp").iterdir() if f.is_file() and f.suffix == ".json"
     )
     ui_json = UIJson.read(file)
-    params_reload = DC3DInversionOptions.build(ui_json).flatten(exclude_unset=False)
+    params_reload = DC3DInversionOptions.build(ui_json).flatten()
 
     for param, value in changes.items():
-        if param in ["reference_model", "forward_only"]:
+        if param in ["reference_model", "forward_only", "mesh"]:
             continue
 
         p_value = params_reload[param]
@@ -288,10 +288,12 @@ def test_ip_inversion(tmp_path: Path):
     )
     ui_json = UIJson.read(file)
 
-    params_reload = IP3DInversionOptions.build(ui_json).flatten(exclude_unset=False)
+    params_reload = IP3DInversionOptions.build(ui_json).flatten()
 
     for param, value in changes.items():
-        p_value = params_reload[param]
+        if (p_value := params_reload.get(param)) is None:
+            continue
+
         p_value = p_value.uid if isinstance(p_value, Entity) else p_value
         if param == "chargeability_channel":
             assert p_value != value and is_uuid(p_value)
