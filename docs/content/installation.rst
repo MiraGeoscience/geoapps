@@ -18,12 +18,12 @@ Extract the package to your drive, preferably an SSD if available.
 
 Running the applications
 ------------------------
-Run ``Start_applications.bat`` from the extracted folder. It:
+Run ``Start_applications.bat`` from the extracted folder. It takes care of:
 
-#. checks that `Pixi <https://pixi.sh/>`_ is on your ``PATH``, and otherwise offers to download
-   and install it (``ensure-pixi.bat``, with checksum verification);
-#. installs the required packages in a local environment under ``.pixi`` (first run only);
-#. starts the applications.
+#. checking that a recent enough `Pixi <https://pixi.sh/>`_ is on your ``PATH``, and otherwise offering to download
+   and install it (``ensure-pixi.ps1``, with checksum verification);
+#. installing the required packages in a local environment under ``.pixi`` (first run only);
+#. starting the applications.
 
 No Conda distribution is needed. If Pixi was just installed, open a new terminal or run the batch file again.
 If you already have Pixi, you can instead run from a command prompt in the extracted folder::

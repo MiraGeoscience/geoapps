@@ -34,13 +34,13 @@ requirements:
   run:
     - python >=${{ python_min }}, <3.15
     # Mira packages
-    - curve-apps >=0.5.0rc1, 0.5.*
-    - geoapps-utils >=0.8.0rc1, 0.8.*
-    - geoh5py >=0.14.0rc1, 0.14.*
-    - grid-apps >=0.3.0rc1, 0.3.*
-    - mira-simpeg >=0.26.0.1rc1, 0.26.0.*
-    - simpeg-drivers >=0.6.0rc1, 0.6.*
-    - surface-apps >=0.2.0rc1, 0.2.*
+    - curve-apps >=0.5.0, 0.5.*
+    - geoapps-utils >=0.8.0, 0.8.*
+    - geoh5py >=0.14.0, 0.14.*
+    - grid-apps >=0.3.0, 0.3.*
+    - mira-simpeg >=0.26.0.1, 0.26.0.*
+    - simpeg-drivers >=0.6.0, 0.6.*
+    - surface-apps >=0.2.0, 0.2.*
 
     # other direct dependencies
     - dask-core 2026.1.*

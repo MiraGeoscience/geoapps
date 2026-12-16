@@ -4,7 +4,7 @@
 setlocal EnableDelayedExpansion
 
 pushd "%~dp0"
-call ensure-pixi.bat
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0ensure-pixi.ps1"
 set "EXIT_CODE=!errorlevel!"
 if !EXIT_CODE! equ 0 (
   pixi run --frozen --environment runtime start
