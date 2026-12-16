@@ -78,10 +78,10 @@ simpeg-drivers = ">=0.6.0,==0.6.*"
 # simpeg-drivers = { git = "https://github.com/MiraGeoscience/simpeg-drivers.git", rev = "main" }
 
 [environments]
-default = { features = ["py312", "mira-pypi", "conda-rt", "webview", "test", "lint", "dev"], solve-group = "py312" }
-py312 = { features = ["py312", "mira-pypi", "conda-rt", "webview", "test", "lint"], solve-group = "py312" }
-py313 = { features = ["py313", "mira-pypi", "conda-rt", "webview", "test", "lint"], solve-group = "py313" }
-py314 = { features = ["py314", "mira-pypi", "conda-rt", "webview", "test", "lint"], solve-group = "py314" }
+default = { features = ["py312", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint", "dev"], solve-group = "py312" }
+py312 = { features = ["py312", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint"], solve-group = "py312" }
+py313 = { features = ["py313", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint"], solve-group = "py313" }
+py314 = { features = ["py314", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint"], solve-group = "py314" }
 runtime = { features = ["py312", "mira-pypi", "conda-rt", "webview"], solve-group = "py312" }
 runtime-py313 = { features = ["py313", "mira-pypi", "conda-rt", "webview"], solve-group = "py313" }
 runtime-py314 = { features = ["py314", "mira-pypi", "conda-rt", "webview"], solve-group = "py314" }
