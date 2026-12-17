@@ -78,13 +78,13 @@ simpeg-drivers = ">=0.6.0,==0.6.*"
 # simpeg-drivers = { git = "https://github.com/MiraGeoscience/simpeg-drivers.git", rev = "main" }
 
 [environments]
-default = { features = ["py312", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint", "dev"], solve-group = "py312" }
-py312 = { features = ["py312", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint"], solve-group = "py312" }
-py313 = { features = ["py313", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint"], solve-group = "py313" }
-py314 = { features = ["py314", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint"], solve-group = "py314" }
-runtime = { features = ["py312", "mira-pypi", "conda-rt", "webview"], solve-group = "py312" }
-runtime-py313 = { features = ["py313", "mira-pypi", "conda-rt", "webview"], solve-group = "py313" }
-runtime-py314 = { features = ["py314", "mira-pypi", "conda-rt", "webview"], solve-group = "py314" }
+default = { features = ["py312", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint", "dev", "root"], solve-group = "py312" }
+py312 = { features = ["py312", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint", "root"], solve-group = "py312" }
+py313 = { features = ["py313", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint", "root"], solve-group = "py313" }
+py314 = { features = ["py314", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint", "root"], solve-group = "py314" }
+runtime = { features = ["py312", "mira-pypi", "conda-rt", "webview", "optional-io", "root"], solve-group = "py312" }
+runtime-py313 = { features = ["py313", "mira-pypi", "conda-rt", "webview", "optional-io", "root"], solve-group = "py313" }
+runtime-py314 = { features = ["py314", "mira-pypi", "conda-rt", "webview", "optional-io", "root"], solve-group = "py314" }
 # pylint, with optional dependencies
 lint = { features = ["py312", "mira-pypi", "conda-rt", "webview", "test", "lint", "optional-io"], solve-group = "lint" }
 docs ={ features = ["py314", "docs"], no-default-feature = true }
@@ -166,6 +166,14 @@ pylint = ">=4.0.9, 4.*"
 [feature.lint.tasks]
 lint = { cmd = "pylint", description = "Run pylint" }
 
+[feature.root.dependencies]
+poetry-core = ">=2.2.1"
+poetry-dynamic-versioning = ">=1.9.1, 1.*"
+uv = "*"
+
+[feature.root.tasks._install-root-no-deps]
+cmd = "uv pip install --python \"$CONDA_PREFIX\" --no-build-isolation --no-deps -e ."
+
 [feature.docs.dependencies]
 ipykernel = "*"
 ipywidgets = "*"
@@ -197,6 +205,7 @@ cmd = "uv pip install --python \"$CONDA_PREFIX\" --no-deps --editable . && uv pi
 
 [tasks.start]
 description = "Start the geoapps notebooks"
+depends-on = ["_install-root-no-deps"]
 cmd = "python -m geoapps.scripts.start_notebook"
 
 [tasks.test-pyvers]

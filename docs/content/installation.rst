@@ -38,6 +38,9 @@ You should see the index page displayed in your default browser.
 
 .. note:: Applications run best with either Chrome or Firefox.
 
+.. note:: ``ipyfilechooser`` may fail with an ``OSError`` if a virtual drive (e.g. ShareFile) is mounted.
+    Close it before running the applications.
+
 
 From PyPI
 ---------
