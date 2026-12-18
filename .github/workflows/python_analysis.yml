@@ -47,7 +47,6 @@ jobs:
       app-name: 'geoapps'
       python-version: '3.12'
       pixi-version: ${{ needs.pixi-options.outputs.version }}
-      pixi-environment: 'lint'
     secrets:
       JFROG_ARTIFACTORY_URL: ${{ secrets.JFROG_ARTIFACTORY_URL }}
       JFROG_ARTIFACTORY_TOKEN: ${{ secrets.JFROG_ARTIFACTORY_TOKEN }}
