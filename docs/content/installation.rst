@@ -6,30 +6,6 @@ Whether you are a developer or an end-user, this page will help you get started 
 Installation
 ------------
 
-Install Conda
-~~~~~~~~~~~~~
-
-Install Conda for Python 3.10 or higher. Follow this link to download its Windows installer (~140 MB of disk space):
-
-`Miniforge <https://github.com/conda-forge/miniforge#download>`_ `(Windows x86_64) <https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Windows-x86_64.exe>`_
-
-.. figure:: ../images/Miniforge3_Setup-1.png
-    :align: center
-    :width: 200
-
-.. figure:: ../images/Miniforge3_Setup-3.png
-    :align: center
-    :width: 200
-
-Registering the Conda distribution as the default Python 3.12 interpreter is optional.
-Preferably uncheck that box if you already have Python 3 installed on your system.
-
-.. note:: We recommend installing **Miniforge**: beyond being smaller,
-    it also installs packages from the conda-forge repository by default,
-    which has no restriction for commercial use, while both Miniconda and Anaconda distributions use the Anaconda repository by default: see `Anaconda Terms of Service <https://www.anaconda.com/terms-of-service>`_ for details.
-    In any case, the installation of **geoapps** forces the usage of the conda-forge repository,
-    and is thus not affected by the Anaconda Terms of Service.
-
 Download the latest geoapps
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -40,47 +16,19 @@ Extract the package to your drive (SSD if available)
 
 Extract the package to your drive, preferably an SSD if available.
 
-.. figure:: ../images/extract.png
-    :align: center
-    :width: 50%
-
-
-Run ``Install_or_Update.bat``
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-The same batch file can be used to install or update **geoapps**.
-A conda environment named ``geoapps`` will be created to prevent conflicts with other software that may rely on Python.
-
-.. figure:: ../images/run_install.png
-    :align: center
-    :width: 50%
-
-.. note:: The assumption is made that Conda has been installed in one
-   of the default directories, depending on the distribution
-   (miniforge3, mambaforge, miniconda3, anaconda3):
-
-   - %LOCALAPPDATA%\\
-   - %USERPROFILE%\\
-   - %LOCALAPPDATA%\\Continuum\\
-   - %PROGRAMDATA%\\
-
-If Conda gets installed in a different directory, users will need to add/edit a
-``get_custom_conda.bat`` file to add their custom path to the ``conda.bat`` file:
-
-.. figure:: ../images/Install_start_bat.png
-    :align: center
-    :width: 75%
-
-
 Running the applications
 ------------------------
-At this point, you will have all required packages to run the applications:
+Run ``Start_applications.bat`` from the extracted folder. It takes care of:
 
-Run ``Start_Applications.bat``
+#. checking that a recent enough `Pixi <https://pixi.sh/>`_ is on your ``PATH``, and otherwise offering to download
+   and install it (``ensure-pixi.ps1``, with checksum verification);
+#. installing the required packages in a local environment under ``.pixi`` (first run only);
+#. starting the applications.
 
-.. figure:: ../images/run_applications.png
-    :align: center
-    :width: 50%
+No Conda distribution is needed. If Pixi was just installed, open a new terminal or run the batch file again.
+If you already have Pixi, you can instead run from a command prompt in the extracted folder::
+
+    $ pixi run --frozen --environment runtime start
 
 You should see the index page displayed in your default browser.
 
@@ -90,27 +38,29 @@ You should see the index page displayed in your default browser.
 
 .. note:: Applications run best with either Chrome or Firefox.
 
+.. note:: ``ipyfilechooser`` may fail with an ``OSError`` if a virtual drive (e.g. ShareFile) is mounted.
+    Close it before running the applications.
 
-From PyPI
----------
 
-The **geoapps** can also be installed directly from PyPI without its dependencies::
+Alternative setup
+-----------------
 
-    $ pip install geoapps
+**geoapps** is also a Python package published on PyPI and conda-forge.
 
-To install the latest development version of **geoapps**, you can use ``pip`` with the
-latest GitHub ``development`` branch::
+It can be installed as such in the usual way with ``pip``, ``uv``, or ``conda``::
 
-    $ pip install git+https://github.com/MiraGeoscience/geoapps.git
+    pip install geoapps
+    uv pip install geoapps
+    conda install -c conda-forge geoapps
 
-To work with **geoapps** source code in development, install from GitHub::
+For an easier installation, it is recommended to install using ``conda``.
 
-    $ git clone --recursive https://github.com/MiraGeoscience/geoapps.git
-    $ cd geoapps
-    $ python setup.py install
+Then start the notebook with::
 
-.. note:: The Jupyter-Notebook applications can be `downloaded from source <https://github.com/MiraGeoscience/geoapps/archive/develop.zip>`_ :
+   start_notebook
 
-    .. figure:: ../images/download.png
-        :align: center
-        :width: 200
+
+Development environment
+-----------------------
+
+For development, see `README-dev.rst <https://github.com/MiraGeoscience/geoapps/blob/develop/README-dev.rst>`_.

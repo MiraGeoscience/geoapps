@@ -11,15 +11,20 @@ ci:
     autoupdate_schedule: quarterly
 
 repos:
+-   repo: https://github.com/python-poetry/poetry
+    rev: 2.5.3
+    hooks:
+    -   id: poetry-check
+        args: [--no-plugins]
 -   repo: https://github.com/hadialqattan/pycln
-    rev: v2.6.0
+    rev: v2.6.1
     hooks:
     -   id: pycln
         args: [--config=pyproject.toml]
 -   repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.9.9
+    rev: v0.17.8
     hooks:
-    -   id: ruff
+    -   id: ruff-check
         args:
         -   --fix
         -   --exit-non-zero-on-fix
@@ -39,35 +44,41 @@ repos:
 #        ]
 #        exclude: ^(docs|geoapps-assets)/
 -   repo: https://github.com/codingjoe/relint
-    rev: 3.3.1
+    rev: 3.6.1
     hooks:
     -   id: relint
         args: [-W]  # to fail on warnings
 -   repo: https://github.com/MiraGeoscience/pre-commit-hooks
-    rev: v1.1.0
+    rev: v1.4.1
     hooks:
     -   id: check-copyright
         files: (^package\.rst|^LICENSE|^README(|-dev)\.rst|\.py|\.pyi)$
         exclude: (^\.|^docs/)
+    -   id: check-recipe
+    -   id: check-pixi-lock
+        args:
+        -   --pypi-feature=mira-pypi
+        -   --conda-feature=conda-rt
+        -   --strict-pypi
     -   id: prepare-commit-msg
     -   id: check-commit-msg
 -   repo: local
     hooks:
     -   id: pylint
         name: pylint
-        entry: .\\devtools\\conda_env_pylint.bat
+        entry: pixi run --as-is lint
         language: system
         require_serial: true  # pylint does its own parallelism
         types: [python]
         exclude: ^(devtools|docs)/
 -   repo: https://github.com/codespell-project/codespell
-    rev: v2.4.1
+    rev: v2.4.3
     hooks:
     -   id: codespell
-        exclude: (-lock\.ya?ml|\benvironments/.*\.ya?ml|\.ipynb|^THIRD_PARTY_SOFTWARE\.rst)$
+        exclude: (pixi\.lock|\.ipynb|^THIRD_PARTY_SOFTWARE\.rst)$
         entry: codespell -I .codespellignore
 -   repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v5.0.0
+    rev: v6.0.0
     hooks:
     -   id: trailing-whitespace
         exclude: \.mdj$
@@ -76,6 +87,7 @@ repos:
     -   id: check-toml
     -   id: check-yaml
     -   id: check-added-large-files
+        exclude: ^pixi\.lock$
 #        args: [--enforce-all]
     -   id: check-case-conflict
     -   id: check-merge-conflict
@@ -96,7 +108,7 @@ repos:
         exclude_types: [jupyter]
         exclude: ^docs/.*/images/
 -   repo: https://github.com/rstcheck/rstcheck
-    rev: v6.2.4
+    rev: v6.3.1
     hooks:
     -   id: rstcheck
         exclude: ^THIRD_PARTY_SOFTWARE.rst$

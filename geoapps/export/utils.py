@@ -30,6 +30,8 @@ def object_2_dataframe(entity, fields=None, inplace=False, vertices=True, index=
         locs = entity.vertices
     elif getattr(entity, "centroids", None) is not None:
         locs = entity.centroids
+    else:
+        raise ValueError("Entity must have vertices or centroids.")
 
     if index is None:
         index = np.arange(locs.shape[0])
