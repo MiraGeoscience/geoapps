@@ -56,7 +56,7 @@ geoh5 = Workspace(PROJECT)
 def test_floating_active():
     mesh = CylindricalMesh([[10] * 16, [np.pi] * 2], [0, 0])
     with pytest.raises(
-        TypeError, match="Input mesh must be of type TreeMesh or TensorMesh."
+        TypeError, match=r"Input mesh must be of type TreeMesh or TensorMesh\."
     ):
         floating_active(mesh, np.zeros(mesh.n_cells))
 
@@ -168,7 +168,7 @@ def test_extract_dcip_survey(tmp_path: Path):
 
         surveys = extract_dcip_survey(workspace, potentials, line_id == 3)
 
-        with pytest.raises(ValueError, match="No cells found in the mask."):
+        with pytest.raises(ValueError, match=r"No cells found in the mask\."):
             extract_dcip_survey(workspace, potentials, line_id == 6)
 
         line_field = surveys.get_entity("line_ids")
@@ -267,37 +267,41 @@ def test_warn_module_not_found():
     def noop(_):
         return None
 
-    with pytest.warns(match="Module 'nonexisting' is missing from the environment."):
+    with pytest.warns(match=r"Module 'nonexisting' is missing from the environment\."):
         with warn_module_not_found():
             import nonexisting as test_import
     with pytest.raises(NameError):
         noop(test_import)
 
-    with pytest.warns(match="Module 'nonexisting' is missing from the environment."):
+    with pytest.warns(match=r"Module 'nonexisting' is missing from the environment\."):
         with warn_module_not_found():
             from nonexisting import nope as test_import_from
     with pytest.raises(NameError):
         noop(test_import_from)
 
-    with pytest.warns(match="Module 'os.nonexisting' is missing from the environment."):
+    with pytest.warns(
+        match=r"Module 'os\.nonexisting' is missing from the environment\."
+    ):
         with warn_module_not_found():
             import os.nonexisting as test_import_os_submodule
     with pytest.raises(NameError):
         noop(test_import_os_submodule)
 
-    with pytest.warns(match="Module 'os.nonexisting' is missing from the environment."):
+    with pytest.warns(
+        match=r"Module 'os\.nonexisting' is missing from the environment\."
+    ):
         with warn_module_not_found():
             from os.nonexisting import nope as test_import_from_os_submodule
     with pytest.raises(NameError):
         noop(test_import_from_os_submodule)
 
-    with pytest.warns(match="Module 'nonexisting' is missing from the environment."):
+    with pytest.warns(match=r"Module 'nonexisting' is missing from the environment\."):
         with warn_module_not_found():
             import nonexisting.nope as test_import_nonexising_submodule
     with pytest.raises(NameError):
         noop(test_import_nonexising_submodule)
 
-    with pytest.warns(match="Module 'nonexisting' is missing from the environment."):
+    with pytest.warns(match=r"Module 'nonexisting' is missing from the environment\."):
         with warn_module_not_found():
             from nonexisting.nope import nada as test_import_from_nonexisting_submodule
     with pytest.raises(NameError):
