@@ -42,16 +42,25 @@ You should see the index page displayed in your default browser.
     Close it before running the applications.
 
 
-From PyPI
----------
+Alternative setup
+-----------------
 
-**geoapps** is also published on PyPI. You should not install it from PyPI alone,
-as the app requires Conda packages to run properly.
-Still, you can install it in an existing Conda environment prepared for geoapps, without its dependencies (``--no-deps``)::
+**geoapps** is also a Python package published on PyPI and conda-forge.
 
-    $ pip install -U --no-deps geoapps
-    $ pip check
+It can be installed as such in the usual way with ``pip``, ``uv``, or ``conda``::
 
-``pip check`` reports any missing or incompatible dependencies.
+    pip install geoapps
+    uv pip install geoapps
+    conda install -c conda-forge geoapps
+
+For an easier installation, it is recommended to install using ``conda``.
+
+Then start the notebook with::
+
+   start_notebook
+
+
+Development environment
+-----------------------
 
 For development, see `README-dev.rst <https://github.com/MiraGeoscience/geoapps/blob/develop/README-dev.rst>`_.

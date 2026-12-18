@@ -85,9 +85,7 @@ py314 = { features = ["py314", "mira-pypi", "conda-rt", "webview", "test", "opti
 runtime = { features = ["py312", "mira-pypi", "conda-rt", "webview", "optional-io", "root"], solve-group = "py312" }
 runtime-py313 = { features = ["py313", "mira-pypi", "conda-rt", "webview", "optional-io", "root"], solve-group = "py313" }
 runtime-py314 = { features = ["py314", "mira-pypi", "conda-rt", "webview", "optional-io", "root"], solve-group = "py314" }
-# pylint, with optional dependencies
-lint = { features = ["py312", "mira-pypi", "conda-rt", "webview", "test", "lint", "optional-io"], solve-group = "lint" }
-docs ={ features = ["py314", "docs"], no-default-feature = true }
+docs = { features = ["py314", "docs", "root"], no-default-feature = true }
 
 [constraints]
 # Security floors
@@ -174,6 +172,11 @@ uv = "*"
 [feature.root.tasks._install-root-no-deps]
 cmd = "uv pip install --python \"$CONDA_PREFIX\" --no-build-isolation --no-deps -e ."
 
+[feature.root.tasks.install-root]
+description = "Install the local package in editable mode and verify dependency compatibility"
+depends-on = ["_install-root-no-deps"]
+cmd = "uv pip check --python \"$CONDA_PREFIX\""
+
 [feature.docs.dependencies]
 ipykernel = "*"
 ipywidgets = "*"
@@ -187,21 +190,16 @@ plotly = "*"
 sphinx = "*"
 sphinx-gallery = "*"
 sphinx-issues = "*"
-
-[feature.docs.tasks._install-no-deps]
-cmd = "uv pip install --python \"$CONDA_PREFIX\" --no-deps ."
+sphinx-rtd-theme = "*"
+sphinxcontrib-googleanalytics = "*"
 
 [feature.docs.tasks.build-docs]
 args = [
     { arg = "builder", default = "html" },
     { arg = "outputdir", default = "docs/_build" },
 ]
-depends-on = ["_install-no-deps"]
+depends-on = ["_install-root-no-deps"]
 cmd = "sphinx-build -T -W -b {{builder}} docs {{outputdir}}/{{builder}}"
-
-[tasks.install]
-description = "Install this package in editable mode"
-cmd = "uv pip install --python \"$CONDA_PREFIX\" --no-deps --editable . && uv pip check --python \"$CONDA_PREFIX\""
 
 [tasks.start]
 description = "Start the geoapps notebooks"
@@ -209,7 +207,7 @@ depends-on = ["_install-root-no-deps"]
 cmd = "python -m geoapps.scripts.start_notebook"
 
 [tasks.test-pyvers]
-description = "Run tests on all Python versions"
+description = "Run tests across supported Python versions"
 depends-on = [
     {task = "test", environment = "py312"},
     {task = "test", environment = "py313"},
@@ -217,13 +215,13 @@ depends-on = [
 ]
 
 [tasks.show-pip-source]
-description = "Show source of installed Mira packages"
+description = "Display installed package metadata and source"
 args = [{ arg = "packages", default = "geoh5py grid-apps geoapps-utils mira-simpeg curve-apps surface-apps simpeg-drivers" }]
 cmd = "uv pip show --python \"$CONDA_PREFIX\" {{ packages }}"
 
 [tasks.use-local-deps]
-description = "Install sibling checkouts as editable dependencies"
-args = [{ arg = "packages", default = "geoh5py grid-apps geoapps-utils simpeg curve-apps surface-apps simpeg-drivers" }]
+description = "Install editable dependencies from sibling checkouts without changing Conda packages"
+args = [{ arg = "packages", default = "geoh5py grid-apps geoapps-utils mira-simpeg curve-apps surface-apps simpeg-drivers" }]
 cmd = """
 uv pip install --python "$CONDA_PREFIX" --no-deps --force-reinstall \
 {% for package in packages | split %} -e ../{{ package | trim }}{% endfor %} \

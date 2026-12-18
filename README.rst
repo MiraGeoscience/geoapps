@@ -29,7 +29,7 @@
 **Geoapps** - Open-source applications in geosciences
 =====================================================
 
-.. image:: https://github.com/MiraGeoscience/geoapps/raw/v0.10.0-rc.2/docs/images/index_page.png
+.. image:: docs/images/index_page.png
     :align: right
     :width: 50%
 
@@ -42,12 +42,33 @@ applications in geoscience. Users will be able to directly leverage the powerful
 .. _Geoscience ANALYST: https://mirageoscience.com/mining-industry-software/geoscience-analyst/
 
 
-Documentation
-^^^^^^^^^^^^^
+Getting Started
+^^^^^^^^^^^^^^^
 
 - `Download the latest stable version at <https://github.com/MiraGeoscience/geoapps/archive/main.zip>`_
 - `Getting started <https://mirageoscience-geoapps.readthedocs-hosted.com/en/stable/content/installation.html#installation>`_
 - `Documentation <https://mirageoscience-geoapps.readthedocs-hosted.com>`_
+
+
+Installation
+^^^^^^^^^^^^
+**geoapps** is a Python package published on PyPI and conda-forge.
+
+It can be installed as such in the usual way with ``pip``, ``uv``, or ``conda``::
+
+    pip install curve-apps
+    uv pip install curve-apps
+    conda install -c conda-forge curve-apps
+
+It can also be installed with ``pip`` or ``uv`` by pointing either to a local source directory
+or to a Git reference (branch or tag). See the pip or uv documentation for details.
+
+
+Setup for development
+^^^^^^^^^^^^^^^^^^^^^
+To configure the development environment and tools, please see `README-dev.rst`_.
+
+.. _README-dev.rst: README-dev.rst
 
 
 Current sponsors
@@ -62,60 +83,6 @@ Current sponsors
 - `Rio Tinto <https://www.riotinto.com/en>`_
 - `Teck <https://www.teck.com/>`_
 - `Vale <https://www.vale.com/canada>`_
-
-
-Installation
-^^^^^^^^^^^^
-**geoapps** is currently written for Python 3.12 or higher.
-
-Install with Pixi
------------------
-
-With `Pixi <https://pixi.sh/>`_ on ``PATH``, from the root of the sources,
-start the applications with **Start_applications.bat**, or::
-
-    pixi run --frozen --environment runtime start
-
-Install with PyPI
------------------
-
-The app requires conda packages: only install it with ``pip --no-deps``, in an environment
-that already provides the dependencies.
-
-From PyPI
-~~~~~~~~~
-
-To install the **geoapps** package published on PyPI::
-
-    $ pip install --no-deps -U geoapps
-
-From a Git tag or branch
-~~~~~~~~~~~~~~~~~~~~~~~~
-If the revision of the package is not on PyPI yet, you can install it from a Git tag::
-
-    $ pip install --no-deps -U --force-reinstall https://github.com/MiraGeoscience/geoapps/archive/refs/tags/TAG.zip
-
-Or to install the latest changes available on a given Git branch::
-
-    $ pip install --no-deps -U --force-reinstall https://github.com/MiraGeoscience/geoapps/archive/refs/heads/BRANCH.zip
-
-.. note::
-
-    The ``--force-reinstall`` option is used to make sure the updated version
-    of the sources is installed, and not the cached version, even if the version number
-    did not change.
-
-    The ``-U`` or ``--upgrade`` option is used to make sure to get the latest version,
-    on not merely reinstall the same version.
-
-    The option ``--no-deps`` is used to avoid installing the dependencies with pip,
-    as they are already installed in the **Conda environment**.
-
-Setup for development
-^^^^^^^^^^^^^^^^^^^^^
-To configure the development environment and tools, please see `README-dev.rst`_.
-
-.. _README-dev.rst: README-dev.rst
 
 
 License
@@ -150,4 +117,8 @@ The use of Third Party Software is governed by the terms of such software licens
 Third Party Software notices and/or additional terms and conditions are located in the
 `THIRD_PARTY_SOFTWARE.rst`_ file.
 
-.. _THIRD_PARTY_SOFTWARE.rst: docs/THIRD_PARTY_SOFTWARE.rst
+.. _THIRD_PARTY_SOFTWARE.rst: ./docs/THIRD_PARTY_SOFTWARE.rst
+
+Trademarks
+^^^^^^^^^^
+"Python" and the Python logos are trademarks or registered trademarks of the Python Software Foundation.

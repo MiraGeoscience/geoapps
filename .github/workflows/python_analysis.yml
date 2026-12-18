@@ -62,7 +62,7 @@ jobs:
       package-manager: 'pixi'
       python-versions: '["3.12", "3.13", "3.14"]'
       pixi-version: ${{ needs.pixi-options.outputs.version }}
-      pixi-setup-task: 'install'
+      pixi-setup-task: 'install-root'
       os: '["ubuntu-latest", "windows-latest"]'
       lfs: true
       cache-number: 1
