@@ -2,5 +2,7 @@
 *.geoh5 filter=lfs diff=lfs merge=lfs -text
 *.h5 filter=lfs diff=lfs merge=lfs -text
 *.min.js filter=lfs diff=lfs merge=lfs -text
-*.ipynb filter=lfs diff=lfs merge=lfs -text
 .git_archival.json export-subst
+
+# doc has some large notebooks
+/docs/**/*.ipynb filter=lfs diff=lfs merge=lfs -text
