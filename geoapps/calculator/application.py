@@ -150,9 +150,6 @@ class Calculator(ObjectDataSelection):
                     new_child = obj.add_data({name: {"values": values}})
                     options[new_child.name] = new_child.uid
 
-                if name == out_var:  # For plotting only
-                    data = new_child
-
         if self.live_link.value:
             monitored_directory_copy(self.export_directory.selected_path, obj)
 
@@ -163,5 +160,6 @@ class Calculator(ObjectDataSelection):
         self.update_uid_name_map()
 
         if self.plot_result:
+            data = obj.get_data(out_var)[0]
             out = plot_plan_data_selection(obj, data)
             self.figure = out[0].figure
