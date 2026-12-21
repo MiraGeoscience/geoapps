@@ -6,7 +6,7 @@ default_stages: [pre-commit,pre-push]
 fail_fast: false
 
 ci:
-    skip: [pylint]
+    skip: [pylint, clear-notebooks]
     autoupdate_branch: _
     autoupdate_schedule: quarterly
 
