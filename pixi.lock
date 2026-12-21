@@ -37,7 +37,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/fonttools-4.69.1-py312h8b7ec3f_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/freetype-2.15.0-ha770c72_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/freexl-2.0.0-h1f12c17_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.3-np2py312hcaec9d6_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.4-np2py312h27c2de2_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/geoana-0.8.1-np2py312h2a48985_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/geos-3.15.1-hee9eb32_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/giflib-6.1.3-hebe6cf0_2.conda
@@ -66,10 +66,10 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libffi-3.7.0-h81df57d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype-2.15.0-ha770c72_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype6-2.15.0-h5e6c136_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.3-h312e237_17.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_7.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_8.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.4-h312e237_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_8.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libhwloc-2.15.0-default_hd7c4d0c_1001.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libhwy-1.4.0-h57c4cff_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda
@@ -90,7 +90,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libspatialite-5.1.0-gpl_h083ccea_24.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libsqlite-3.55.0-hf739112_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libssh2-1.11.1-h1814cea_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libtiff-4.7.2-h57b6509_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libwebp-base-1.6.0-hd42ef1d_1.conda
@@ -131,7 +131,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pyyaml-6.0.3-py312h8b7ec3f_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pyzmq-27.3.0-py312h8a5ba0d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/qhull-2020.2-haf43d43_6.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-hd6e31c0_1.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-h45f7bd0_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/rpds-py-2026.9.1-py312hc767a74_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/scikit-image-0.26.0-np2py312hd613345_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/scikit-learn-1.8.0-np2py312h3226591_1.conda
@@ -143,10 +143,10 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tcm-1.6.0-haa8c3ee_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tornado-6.6.2-py312h1b36aeb_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.16.5-py312h1b36aeb_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.17.2-py312h1b36aeb_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/unicodedata2-18.0.0-py312h5cc1888_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/uriparser-1.0.3-hd2095e1_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.14-he663f3b_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.15-he663f3b_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/wcwidth-0.9.6-py311hd139983_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/wrapt-2.5.2-py312h1b36aeb_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/xerces-c-3.3.0-h247290e_3.conda
@@ -209,7 +209,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpx-0.29.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/hyperframe-6.1.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imageio-2.38.2-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
@@ -304,12 +304,12 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/six-1.17.0-pyhe01879c_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sniffio-1.3.1-pyhd8ed1ab_2.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sortedcontainers-2.4.0-pyhd8ed1ab_1.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/stack_data-0.6.3-pyhd8ed1ab_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tblib-3.2.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/terminado-0.19.0-pyh53cf698_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.12.12-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomlkit-0.15.3-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
@@ -393,7 +393,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpx-0.29.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/hyperframe-6.1.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imageio-2.38.2-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
@@ -487,12 +487,12 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/six-1.17.0-pyhe01879c_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sniffio-1.3.1-pyhd8ed1ab_2.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sortedcontainers-2.4.0-pyhd8ed1ab_1.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/stack_data-0.6.3-pyhd8ed1ab_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tblib-3.2.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/terminado-0.19.0-pyhe2676ad_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.12.12-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomlkit-0.15.3-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
@@ -532,7 +532,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/fonttools-4.69.1-py312h86e620d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/freetype-2.15.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/freexl-2.0.0-h037be62_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.3-np2py312h0b50ce4_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.4-np2py312h17e680a_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/geoana-0.8.1-np2py312h7c90ba1_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/geos-3.15.1-he7359fe_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/h5py-3.15.1-nompi_py312h03cd2ba_101.conda
@@ -555,7 +555,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/libffi-3.7.0-h3d046cb_1.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libfreetype-2.15.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libfreetype6-2.15.0-h4182333_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.3-hc750d8e_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.4-hc750d8e_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libhwloc-2.15.0-default_hae90fe0_1001.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libhwy-1.4.0-h2419aca_2.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libiconv-1.18-hc1393d2_3.conda
@@ -620,11 +620,11 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/tcm-1.6.0-hdd624b6_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tk-8.6.13-h967ab96_4.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tornado-6.6.2-py312hf7cb1f0_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.16.5-py312hf7cb1f0_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.17.2-py312hf7cb1f0_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/ucrt-10.0.28000.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/unicodedata2-18.0.0-py312hcd56023_2.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/uriparser-1.0.3-h5461014_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.14-hd055ec7_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.15-hd055ec7_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc-14.5-h17caf24_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc14_runtime-14.52.37029-h0e191be_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_46.conda
@@ -664,8 +664,8 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libffi-3.7.0-h81df57d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype-2.15.0-ha770c72_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype6-2.15.0-h5e6c136_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgomp-16.2.0-he0feb66_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_8.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgomp-16.2.0-he0feb66_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libjpeg-turbo-3.2.1-h7cc23a3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/liblzma-5.8.5-h7cc23a3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libmpdec-4.0.0-hb03c661_2.conda
@@ -673,7 +673,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libpython-3.14.11-hd51c5da_100_cp314.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libsodium-1.0.22-hebe6cf0_3.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libsqlite-3.55.0-h0737f62_100.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libtiff-4.7.2-h57b6509_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libwebp-base-1.6.0-hd42ef1d_1.conda
@@ -689,12 +689,12 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pthread-stubs-0.4-h7cc23a3_1004.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/python-3.14.11-heae1dce_100_cp314.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pyzmq-27.3.0-py312h8a5ba0d_1.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-hd6e31c0_1.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-h45f7bd0_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/rpds-py-2026.9.1-py314h7e8cd81_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tornado-6.6.2-py314hfe1a184_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.16.5-py314hfe1a184_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.14-he663f3b_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.17.2-py314hfe1a184_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.15-he663f3b_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/wcwidth-0.9.6-py311hd139983_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/xorg-libxau-1.0.12-h7cc23a3_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/xorg-libxdmcp-1.1.5-h7cc23a3_2.conda
@@ -716,7 +716,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/docutils-0.22.4-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/dunamai-1.26.3-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/executing-2.3.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imagesize-2.0.1-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/ipykernel-7.4.0-pyh4a3486f_0.conda
@@ -765,7 +765,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/requests-2.34.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/roman-numerals-4.1.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/snowballstemmer-3.2.1-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sphinx-9.2.0-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sphinx-gallery-0.22.1-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sphinx-issues-6.0.0-pyhd8ed1ab_0.conda
@@ -804,7 +804,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/docutils-0.22.4-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/dunamai-1.26.3-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/executing-2.3.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imagesize-2.0.1-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/ipykernel-7.4.0-pyhe2676ad_0.conda
@@ -851,7 +851,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/requests-2.34.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/roman-numerals-4.1.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/snowballstemmer-3.2.1-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sphinx-9.2.0-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sphinx-gallery-0.22.1-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sphinx-issues-6.0.0-pyhd8ed1ab_0.conda
@@ -907,9 +907,9 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/rpds-py-2026.9.1-py314h4ff6afe_1.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tk-8.6.13-h967ab96_4.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tornado-6.6.2-py314hccb96ef_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.16.5-py314hccb96ef_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.17.2-py314hccb96ef_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/ucrt-10.0.28000.0-h57928b3_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.14-hd055ec7_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.15-hd055ec7_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc-14.5-h17caf24_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc14_runtime-14.52.37029-h0e191be_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_46.conda
@@ -943,7 +943,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/fonttools-4.69.1-py312h8b7ec3f_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/freetype-2.15.0-ha770c72_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/freexl-2.0.0-h1f12c17_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.3-np2py312hcaec9d6_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.4-np2py312h27c2de2_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/geoana-0.8.1-np2py312h2a48985_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/geos-3.15.1-hee9eb32_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/giflib-6.1.3-hebe6cf0_2.conda
@@ -972,10 +972,10 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libffi-3.7.0-h81df57d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype-2.15.0-ha770c72_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype6-2.15.0-h5e6c136_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.3-h312e237_17.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_7.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_8.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.4-h312e237_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_8.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libhwloc-2.15.0-default_hd7c4d0c_1001.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libhwy-1.4.0-h57c4cff_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda
@@ -996,7 +996,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libspatialite-5.1.0-gpl_h083ccea_24.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libsqlite-3.55.0-hf739112_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libssh2-1.11.1-h1814cea_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libtiff-4.7.2-h57b6509_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libwebp-base-1.6.0-hd42ef1d_1.conda
@@ -1037,7 +1037,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pyyaml-6.0.3-py312h8b7ec3f_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pyzmq-27.3.0-py312h8a5ba0d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/qhull-2020.2-haf43d43_6.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-hd6e31c0_1.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-h45f7bd0_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/rpds-py-2026.9.1-py312hc767a74_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/scikit-image-0.26.0-np2py312hd613345_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/scikit-learn-1.8.0-np2py312h3226591_1.conda
@@ -1049,10 +1049,10 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tcm-1.6.0-haa8c3ee_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tornado-6.6.2-py312h1b36aeb_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.16.5-py312h1b36aeb_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.17.2-py312h1b36aeb_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/unicodedata2-18.0.0-py312h5cc1888_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/uriparser-1.0.3-hd2095e1_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.14-he663f3b_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.15-he663f3b_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/wcwidth-0.9.6-py311hd139983_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/wrapt-2.5.2-py312h1b36aeb_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/xerces-c-3.3.0-h247290e_3.conda
@@ -1115,7 +1115,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpx-0.29.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/hyperframe-6.1.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imageio-2.38.2-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
@@ -1209,12 +1209,12 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/six-1.17.0-pyhe01879c_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sniffio-1.3.1-pyhd8ed1ab_2.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sortedcontainers-2.4.0-pyhd8ed1ab_1.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/stack_data-0.6.3-pyhd8ed1ab_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tblib-3.2.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/terminado-0.19.0-pyh53cf698_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.12.12-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomlkit-0.15.3-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
@@ -1298,7 +1298,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpx-0.29.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/hyperframe-6.1.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imageio-2.38.2-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
@@ -1391,12 +1391,12 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/six-1.17.0-pyhe01879c_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sniffio-1.3.1-pyhd8ed1ab_2.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sortedcontainers-2.4.0-pyhd8ed1ab_1.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/stack_data-0.6.3-pyhd8ed1ab_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tblib-3.2.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/terminado-0.19.0-pyhe2676ad_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.12.12-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomlkit-0.15.3-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
@@ -1436,7 +1436,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/fonttools-4.69.1-py312h86e620d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/freetype-2.15.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/freexl-2.0.0-h037be62_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.3-np2py312h0b50ce4_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.4-np2py312h17e680a_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/geoana-0.8.1-np2py312h7c90ba1_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/geos-3.15.1-he7359fe_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/h5py-3.15.1-nompi_py312h03cd2ba_101.conda
@@ -1459,7 +1459,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/libffi-3.7.0-h3d046cb_1.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libfreetype-2.15.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libfreetype6-2.15.0-h4182333_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.3-hc750d8e_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.4-hc750d8e_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libhwloc-2.15.0-default_hae90fe0_1001.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libhwy-1.4.0-h2419aca_2.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libiconv-1.18-hc1393d2_3.conda
@@ -1524,11 +1524,11 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/tcm-1.6.0-hdd624b6_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tk-8.6.13-h967ab96_4.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tornado-6.6.2-py312hf7cb1f0_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.16.5-py312hf7cb1f0_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.17.2-py312hf7cb1f0_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/ucrt-10.0.28000.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/unicodedata2-18.0.0-py312hcd56023_2.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/uriparser-1.0.3-h5461014_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.14-hd055ec7_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.15-hd055ec7_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc-14.5-h17caf24_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc14_runtime-14.52.37029-h0e191be_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_46.conda
@@ -1574,7 +1574,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/fonttools-4.69.1-py313h2af15c8_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/freetype-2.15.0-ha770c72_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/freexl-2.0.0-h1f12c17_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.3-np2py313h1261f03_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.4-np2py313h6248ca2_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/geoana-0.8.1-np2py313h0f78c12_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/geos-3.15.1-hee9eb32_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/giflib-6.1.3-hebe6cf0_2.conda
@@ -1603,10 +1603,10 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libffi-3.7.0-h81df57d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype-2.15.0-ha770c72_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype6-2.15.0-h5e6c136_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.3-h312e237_17.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_7.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_8.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.4-h312e237_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_8.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libhwloc-2.15.0-default_hd7c4d0c_1001.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libhwy-1.4.0-h57c4cff_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda
@@ -1628,7 +1628,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libspatialite-5.1.0-gpl_h083ccea_24.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libsqlite-3.55.0-hf739112_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libssh2-1.11.1-h1814cea_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libtiff-4.7.2-h57b6509_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libwebp-base-1.6.0-hd42ef1d_1.conda
@@ -1668,7 +1668,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pyyaml-6.0.3-py313h2af15c8_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pyzmq-27.3.0-py312h8a5ba0d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/qhull-2020.2-haf43d43_6.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-hd6e31c0_1.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-h45f7bd0_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/rpds-py-2026.9.1-py313ha296275_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/scikit-image-0.26.0-np2py313h9b40293_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/scikit-learn-1.8.0-np2py313h16d504d_1.conda
@@ -1680,9 +1680,9 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tcm-1.6.0-haa8c3ee_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tornado-6.6.2-py313hd42f317_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.16.5-py313hd42f317_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.17.2-py313hd42f317_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/uriparser-1.0.3-hd2095e1_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.14-he663f3b_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.15-he663f3b_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/wcwidth-0.9.6-py311hd139983_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/wrapt-2.5.2-py313hd42f317_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/xerces-c-3.3.0-h247290e_3.conda
@@ -1745,7 +1745,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpx-0.29.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/hyperframe-6.1.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imageio-2.38.2-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
@@ -1839,12 +1839,12 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/six-1.17.0-pyhe01879c_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sniffio-1.3.1-pyhd8ed1ab_2.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sortedcontainers-2.4.0-pyhd8ed1ab_1.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/stack_data-0.6.3-pyhd8ed1ab_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tblib-3.2.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/terminado-0.19.0-pyh53cf698_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.12.12-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomlkit-0.15.3-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
@@ -1928,7 +1928,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpx-0.29.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/hyperframe-6.1.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imageio-2.38.2-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
@@ -2021,12 +2021,12 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/six-1.17.0-pyhe01879c_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sniffio-1.3.1-pyhd8ed1ab_2.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sortedcontainers-2.4.0-pyhd8ed1ab_1.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/stack_data-0.6.3-pyhd8ed1ab_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tblib-3.2.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/terminado-0.19.0-pyhe2676ad_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.12.12-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomlkit-0.15.3-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
@@ -2066,7 +2066,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/fonttools-4.69.1-py313h4a9cc31_1.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/freetype-2.15.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/freexl-2.0.0-h037be62_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.3-np2py313h65c7fdd_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.4-np2py313h3c59dba_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/geoana-0.8.1-np2py313hedd11bf_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/geos-3.15.1-he7359fe_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/h5py-3.15.1-nompi_py313hf7f959b_101.conda
@@ -2089,7 +2089,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/libffi-3.7.0-h3d046cb_1.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libfreetype-2.15.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libfreetype6-2.15.0-h4182333_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.3-hc750d8e_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.4-hc750d8e_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libhwloc-2.15.0-default_hae90fe0_1001.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libhwy-1.4.0-h2419aca_2.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libiconv-1.18-hc1393d2_3.conda
@@ -2155,10 +2155,10 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/tcm-1.6.0-hdd624b6_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tk-8.6.13-h967ab96_4.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tornado-6.6.2-py313hf303900_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.16.5-py313hf303900_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.17.2-py313hf303900_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/ucrt-10.0.28000.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/uriparser-1.0.3-h5461014_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.14-hd055ec7_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.15-hd055ec7_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc-14.5-h17caf24_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc14_runtime-14.52.37029-h0e191be_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_46.conda
@@ -2204,7 +2204,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/fonttools-4.69.1-py314h93e9acf_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/freetype-2.15.0-ha770c72_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/freexl-2.0.0-h1f12c17_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.3-np2py314he4b0b29_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.4-np2py314h3e8a85c_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/geoana-0.8.1-np2py314hb287c12_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/geos-3.15.1-hee9eb32_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/giflib-6.1.3-hebe6cf0_2.conda
@@ -2233,10 +2233,10 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libffi-3.7.0-h81df57d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype-2.15.0-ha770c72_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype6-2.15.0-h5e6c136_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.3-h312e237_17.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_7.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_8.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.4-h312e237_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_8.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libhwloc-2.15.0-default_hd7c4d0c_1001.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libhwy-1.4.0-h57c4cff_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda
@@ -2258,7 +2258,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libspatialite-5.1.0-gpl_h083ccea_24.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libsqlite-3.55.0-hf739112_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libssh2-1.11.1-h1814cea_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libtiff-4.7.2-h57b6509_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libwebp-base-1.6.0-hd42ef1d_1.conda
@@ -2298,7 +2298,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pyyaml-6.0.3-py314h93e9acf_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pyzmq-27.3.0-py312h8a5ba0d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/qhull-2020.2-haf43d43_6.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-hd6e31c0_1.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-h45f7bd0_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/rpds-py-2026.9.1-py314h7e8cd81_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/scikit-image-0.26.0-np2py314h04c980a_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/scikit-learn-1.8.0-np2py314hf09ca88_1.conda
@@ -2310,9 +2310,9 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tcm-1.6.0-haa8c3ee_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tornado-6.6.2-py314hfe1a184_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.16.5-py314hfe1a184_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.17.2-py314hfe1a184_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/uriparser-1.0.3-hd2095e1_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.14-he663f3b_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.15-he663f3b_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/wcwidth-0.9.6-py311hd139983_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/wrapt-2.5.2-py314hfe1a184_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/xerces-c-3.3.0-h247290e_3.conda
@@ -2375,7 +2375,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpx-0.29.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/hyperframe-6.1.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imageio-2.38.2-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
@@ -2469,12 +2469,12 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/six-1.17.0-pyhe01879c_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sniffio-1.3.1-pyhd8ed1ab_2.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sortedcontainers-2.4.0-pyhd8ed1ab_1.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/stack_data-0.6.3-pyhd8ed1ab_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tblib-3.2.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/terminado-0.19.0-pyh53cf698_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.12.12-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomlkit-0.15.3-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
@@ -2558,7 +2558,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpx-0.29.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/hyperframe-6.1.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imageio-2.38.2-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
@@ -2651,12 +2651,12 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/six-1.17.0-pyhe01879c_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sniffio-1.3.1-pyhd8ed1ab_2.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sortedcontainers-2.4.0-pyhd8ed1ab_1.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/stack_data-0.6.3-pyhd8ed1ab_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tblib-3.2.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/terminado-0.19.0-pyhe2676ad_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.12.12-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomlkit-0.15.3-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
@@ -2696,7 +2696,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/fonttools-4.69.1-py314hf7b817b_1.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/freetype-2.15.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/freexl-2.0.0-h037be62_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.3-np2py314ha89a96e_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.4-np2py314h5e8e15a_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/geoana-0.8.1-np2py314h1495373_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/geos-3.15.1-he7359fe_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/h5py-3.15.1-nompi_py314hc249e69_101.conda
@@ -2719,7 +2719,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/libffi-3.7.0-h3d046cb_1.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libfreetype-2.15.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libfreetype6-2.15.0-h4182333_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.3-hc750d8e_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.4-hc750d8e_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libhwloc-2.15.0-default_hae90fe0_1001.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libhwy-1.4.0-h2419aca_2.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libiconv-1.18-hc1393d2_3.conda
@@ -2785,10 +2785,10 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/tcm-1.6.0-hdd624b6_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tk-8.6.13-h967ab96_4.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tornado-6.6.2-py314hccb96ef_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.16.5-py314hccb96ef_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.17.2-py314hccb96ef_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/ucrt-10.0.28000.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/uriparser-1.0.3-h5461014_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.14-hd055ec7_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.15-hd055ec7_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc-14.5-h17caf24_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc14_runtime-14.52.37029-h0e191be_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_46.conda
@@ -2832,7 +2832,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/fonttools-4.69.1-py312h8b7ec3f_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/freetype-2.15.0-ha770c72_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/freexl-2.0.0-h1f12c17_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.3-np2py312hcaec9d6_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.4-np2py312h27c2de2_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/geoana-0.8.1-np2py312h2a48985_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/geos-3.15.1-hee9eb32_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/giflib-6.1.3-hebe6cf0_2.conda
@@ -2861,10 +2861,10 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libffi-3.7.0-h81df57d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype-2.15.0-ha770c72_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype6-2.15.0-h5e6c136_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.3-h312e237_17.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_7.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_8.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.4-h312e237_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_8.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libhwloc-2.15.0-default_hd7c4d0c_1001.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libhwy-1.4.0-h57c4cff_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda
@@ -2885,7 +2885,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libspatialite-5.1.0-gpl_h083ccea_24.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libsqlite-3.55.0-hf739112_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libssh2-1.11.1-h1814cea_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libtiff-4.7.2-h57b6509_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libwebp-base-1.6.0-hd42ef1d_1.conda
@@ -2926,7 +2926,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pyyaml-6.0.3-py312h8b7ec3f_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pyzmq-27.3.0-py312h8a5ba0d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/qhull-2020.2-haf43d43_6.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-hd6e31c0_1.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-h45f7bd0_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/rpds-py-2026.9.1-py312hc767a74_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/scikit-image-0.26.0-np2py312hd613345_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/scikit-learn-1.8.0-np2py312h3226591_1.conda
@@ -2938,10 +2938,10 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tcm-1.6.0-haa8c3ee_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tornado-6.6.2-py312h1b36aeb_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.16.5-py312h1b36aeb_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.17.2-py312h1b36aeb_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/unicodedata2-18.0.0-py312h5cc1888_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/uriparser-1.0.3-hd2095e1_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.14-he663f3b_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.15-he663f3b_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/wcwidth-0.9.6-py311hd139983_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/wrapt-2.5.2-py312h1b36aeb_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/xerces-c-3.3.0-h247290e_3.conda
@@ -3001,7 +3001,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpx-0.29.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/hyperframe-6.1.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imageio-2.38.2-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
@@ -3087,12 +3087,12 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/six-1.17.0-pyhe01879c_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sniffio-1.3.1-pyhd8ed1ab_2.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sortedcontainers-2.4.0-pyhd8ed1ab_1.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/stack_data-0.6.3-pyhd8ed1ab_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tblib-3.2.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/terminado-0.19.0-pyh53cf698_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.12.12-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomlkit-0.15.3-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tqdm-4.70.1-pyhfa0c392_0.conda
@@ -3173,7 +3173,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpx-0.29.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/hyperframe-6.1.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imageio-2.38.2-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
@@ -3258,12 +3258,12 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/six-1.17.0-pyhe01879c_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sniffio-1.3.1-pyhd8ed1ab_2.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sortedcontainers-2.4.0-pyhd8ed1ab_1.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/stack_data-0.6.3-pyhd8ed1ab_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tblib-3.2.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/terminado-0.19.0-pyhe2676ad_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.12.12-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomlkit-0.15.3-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tqdm-4.70.1-pyh6be1c34_0.conda
@@ -3300,7 +3300,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/fonttools-4.69.1-py312h86e620d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/freetype-2.15.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/freexl-2.0.0-h037be62_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.3-np2py312h0b50ce4_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.4-np2py312h17e680a_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/geoana-0.8.1-np2py312h7c90ba1_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/geos-3.15.1-he7359fe_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/h5py-3.15.1-nompi_py312h03cd2ba_101.conda
@@ -3323,7 +3323,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/libffi-3.7.0-h3d046cb_1.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libfreetype-2.15.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libfreetype6-2.15.0-h4182333_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.3-hc750d8e_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.4-hc750d8e_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libhwloc-2.15.0-default_hae90fe0_1001.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libhwy-1.4.0-h2419aca_2.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libiconv-1.18-hc1393d2_3.conda
@@ -3388,11 +3388,11 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/tcm-1.6.0-hdd624b6_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tk-8.6.13-h967ab96_4.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tornado-6.6.2-py312hf7cb1f0_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.16.5-py312hf7cb1f0_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.17.2-py312hf7cb1f0_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/ucrt-10.0.28000.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/unicodedata2-18.0.0-py312hcd56023_2.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/uriparser-1.0.3-h5461014_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.14-hd055ec7_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.15-hd055ec7_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc-14.5-h17caf24_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc14_runtime-14.52.37029-h0e191be_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_46.conda
@@ -3436,7 +3436,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/fonttools-4.69.1-py313h2af15c8_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/freetype-2.15.0-ha770c72_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/freexl-2.0.0-h1f12c17_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.3-np2py313h1261f03_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.4-np2py313h6248ca2_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/geoana-0.8.1-np2py313h0f78c12_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/geos-3.15.1-hee9eb32_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/giflib-6.1.3-hebe6cf0_2.conda
@@ -3465,10 +3465,10 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libffi-3.7.0-h81df57d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype-2.15.0-ha770c72_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype6-2.15.0-h5e6c136_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.3-h312e237_17.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_7.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_8.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.4-h312e237_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_8.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libhwloc-2.15.0-default_hd7c4d0c_1001.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libhwy-1.4.0-h57c4cff_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda
@@ -3490,7 +3490,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libspatialite-5.1.0-gpl_h083ccea_24.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libsqlite-3.55.0-hf739112_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libssh2-1.11.1-h1814cea_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libtiff-4.7.2-h57b6509_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libwebp-base-1.6.0-hd42ef1d_1.conda
@@ -3530,7 +3530,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pyyaml-6.0.3-py313h2af15c8_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pyzmq-27.3.0-py312h8a5ba0d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/qhull-2020.2-haf43d43_6.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-hd6e31c0_1.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-h45f7bd0_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/rpds-py-2026.9.1-py313ha296275_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/scikit-image-0.26.0-np2py313h9b40293_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/scikit-learn-1.8.0-np2py313h16d504d_1.conda
@@ -3542,9 +3542,9 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tcm-1.6.0-haa8c3ee_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tornado-6.6.2-py313hd42f317_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.16.5-py313hd42f317_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.17.2-py313hd42f317_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/uriparser-1.0.3-hd2095e1_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.14-he663f3b_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.15-he663f3b_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/wcwidth-0.9.6-py311hd139983_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/wrapt-2.5.2-py313hd42f317_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/xerces-c-3.3.0-h247290e_3.conda
@@ -3604,7 +3604,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpx-0.29.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/hyperframe-6.1.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imageio-2.38.2-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
@@ -3690,12 +3690,12 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/six-1.17.0-pyhe01879c_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sniffio-1.3.1-pyhd8ed1ab_2.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sortedcontainers-2.4.0-pyhd8ed1ab_1.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/stack_data-0.6.3-pyhd8ed1ab_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tblib-3.2.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/terminado-0.19.0-pyh53cf698_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.12.12-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomlkit-0.15.3-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tqdm-4.70.1-pyhfa0c392_0.conda
@@ -3776,7 +3776,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpx-0.29.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/hyperframe-6.1.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imageio-2.38.2-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
@@ -3861,12 +3861,12 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/six-1.17.0-pyhe01879c_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sniffio-1.3.1-pyhd8ed1ab_2.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sortedcontainers-2.4.0-pyhd8ed1ab_1.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/stack_data-0.6.3-pyhd8ed1ab_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tblib-3.2.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/terminado-0.19.0-pyhe2676ad_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.12.12-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomlkit-0.15.3-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tqdm-4.70.1-pyh6be1c34_0.conda
@@ -3903,7 +3903,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/fonttools-4.69.1-py313h4a9cc31_1.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/freetype-2.15.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/freexl-2.0.0-h037be62_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.3-np2py313h65c7fdd_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.4-np2py313h3c59dba_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/geoana-0.8.1-np2py313hedd11bf_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/geos-3.15.1-he7359fe_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/h5py-3.15.1-nompi_py313hf7f959b_101.conda
@@ -3926,7 +3926,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/libffi-3.7.0-h3d046cb_1.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libfreetype-2.15.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libfreetype6-2.15.0-h4182333_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.3-hc750d8e_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.4-hc750d8e_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libhwloc-2.15.0-default_hae90fe0_1001.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libhwy-1.4.0-h2419aca_2.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libiconv-1.18-hc1393d2_3.conda
@@ -3992,10 +3992,10 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/tcm-1.6.0-hdd624b6_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tk-8.6.13-h967ab96_4.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tornado-6.6.2-py313hf303900_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.16.5-py313hf303900_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.17.2-py313hf303900_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/ucrt-10.0.28000.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/uriparser-1.0.3-h5461014_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.14-hd055ec7_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.15-hd055ec7_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc-14.5-h17caf24_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc14_runtime-14.52.37029-h0e191be_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_46.conda
@@ -4039,7 +4039,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/fonttools-4.69.1-py314h93e9acf_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/freetype-2.15.0-ha770c72_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/freexl-2.0.0-h1f12c17_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.3-np2py314he4b0b29_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.4-np2py314h3e8a85c_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/geoana-0.8.1-np2py314hb287c12_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/geos-3.15.1-hee9eb32_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/giflib-6.1.3-hebe6cf0_2.conda
@@ -4068,10 +4068,10 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libffi-3.7.0-h81df57d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype-2.15.0-ha770c72_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libfreetype6-2.15.0-h5e6c136_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.3-h312e237_17.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_7.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_8.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.4-h312e237_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_8.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libhwloc-2.15.0-default_hd7c4d0c_1001.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libhwy-1.4.0-h57c4cff_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libiconv-1.18-h0cb94f2_3.conda
@@ -4093,7 +4093,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libspatialite-5.1.0-gpl_h083ccea_24.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libsqlite-3.55.0-hf739112_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libssh2-1.11.1-h1814cea_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_7.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_8.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libtiff-4.7.2-h57b6509_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libuuid-2.42.4-hcfc3c73_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/libwebp-base-1.6.0-hd42ef1d_1.conda
@@ -4133,7 +4133,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pyyaml-6.0.3-py314h93e9acf_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/pyzmq-27.3.0-py312h8a5ba0d_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/qhull-2020.2-haf43d43_6.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-hd6e31c0_1.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-h45f7bd0_2.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/rpds-py-2026.9.1-py314h7e8cd81_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/scikit-image-0.26.0-np2py314h04c980a_1.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/scikit-learn-1.8.0-np2py314hf09ca88_1.conda
@@ -4145,9 +4145,9 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tcm-1.6.0-haa8c3ee_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tk-8.6.13-noxft_h1df4ec4_4.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/tornado-6.6.2-py314hfe1a184_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.16.5-py314hfe1a184_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.17.2-py314hfe1a184_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/uriparser-1.0.3-hd2095e1_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.14-he663f3b_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.15-he663f3b_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/wcwidth-0.9.6-py311hd139983_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/wrapt-2.5.2-py314hfe1a184_0.conda
       - conda: https://repo.prefix.dev/conda-forge/linux-64/xerces-c-3.3.0-h247290e_3.conda
@@ -4207,7 +4207,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpx-0.29.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/hyperframe-6.1.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imageio-2.38.2-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
@@ -4293,12 +4293,12 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/six-1.17.0-pyhe01879c_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sniffio-1.3.1-pyhd8ed1ab_2.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sortedcontainers-2.4.0-pyhd8ed1ab_1.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/stack_data-0.6.3-pyhd8ed1ab_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tblib-3.2.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/terminado-0.19.0-pyh53cf698_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.12.12-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomlkit-0.15.3-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tqdm-4.70.1-pyhfa0c392_0.conda
@@ -4379,7 +4379,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpcore-1.0.9-pyh29332c3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/httpx-0.29.0-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/hyperframe-6.1.0-pyhd8ed1ab_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/imageio-2.38.2-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib-metadata-10.0.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/importlib_resources-7.1.0-pyhd8ed1ab_0.conda
@@ -4464,12 +4464,12 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/noarch/six-1.17.0-pyhe01879c_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sniffio-1.3.1-pyhd8ed1ab_2.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/sortedcontainers-2.4.0-pyhd8ed1ab_1.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/stack_data-0.6.3-pyhd8ed1ab_1.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tblib-3.2.2-pyhcf101f3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/terminado-0.19.0-pyhe2676ad_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/threadpoolctl-3.8.0-pyhc455866_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.12.12-pyhc364b38_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tomlkit-0.15.3-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/toolz-1.2.0-pyh5ded981_0.conda
       - conda: https://repo.prefix.dev/conda-forge/noarch/tqdm-4.70.1-pyh6be1c34_0.conda
@@ -4506,7 +4506,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/fonttools-4.69.1-py314hf7b817b_1.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/freetype-2.15.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/freexl-2.0.0-h037be62_3.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.3-np2py314ha89a96e_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.4-np2py314h5e8e15a_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/geoana-0.8.1-np2py314h1495373_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/geos-3.15.1-he7359fe_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/h5py-3.15.1-nompi_py314hc249e69_101.conda
@@ -4529,7 +4529,7 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/libffi-3.7.0-h3d046cb_1.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libfreetype-2.15.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libfreetype6-2.15.0-h4182333_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.3-hc750d8e_17.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.4-hc750d8e_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libhwloc-2.15.0-default_hae90fe0_1001.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libhwy-1.4.0-h2419aca_2.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/libiconv-1.18-hc1393d2_3.conda
@@ -4595,10 +4595,10 @@ environments:
       - conda: https://repo.prefix.dev/conda-forge/win-64/tcm-1.6.0-hdd624b6_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tk-8.6.13-h967ab96_4.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/tornado-6.6.2-py314hccb96ef_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.16.5-py314hccb96ef_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.17.2-py314hccb96ef_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/ucrt-10.0.28000.0-h57928b3_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/uriparser-1.0.3-h5461014_0.conda
-      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.14-hd055ec7_0.conda
+      - conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.15-hd055ec7_0.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc-14.5-h17caf24_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vc14_runtime-14.52.37029-h0e191be_46.conda
       - conda: https://repo.prefix.dev/conda-forge/win-64/vcomp14-14.52.37029-h54d7a3b_46.conda
@@ -5037,7 +5037,7 @@ packages:
   license: MIT
   license_family: MIT
   purls:
-  - pkg:pypi/debugpy?source=compressed-mapping
+  - pkg:pypi/debugpy?source=hash-mapping
   run_exports: {}
   size: 2842039
   timestamp: 1793558459911
@@ -5053,7 +5053,7 @@ packages:
   license: MIT
   license_family: MIT
   purls:
-  - pkg:pypi/debugpy?source=compressed-mapping
+  - pkg:pypi/debugpy?source=hash-mapping
   run_exports: {}
   size: 2844460
   timestamp: 1793558452448
@@ -5282,89 +5282,89 @@ packages:
     - freexl >=2.0.0,<3.0a0
   size: 61572
   timestamp: 1789587301481
-- conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.3-np2py312hcaec9d6_17.conda
-  sha256: 146963e6334973dfb467111a2928b9af796048d9d6c50db6b9557436bef84c46
-  md5: 144120c3582a33c2ffce04c3b22186fe
+- conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.4-np2py312h27c2de2_0.conda
+  sha256: 4a4ef19d88cd09e688a5a8a1b8ee45874e74611bd7f26eada6df8779a9897f02
+  md5: 03b2808a7be230fa41575124ebd0fcbb
   depends:
   - python
-  - libgdal-core 3.13.3.*
+  - libgdal-core 3.13.4.*
   - libstdcxx >=15
   - libgcc >=15
   - __glibc >=2.17,<3.0.a0
-  - lz4-c >=1.11.1,<1.12.0a0
-  - libiconv >=1.18,<2.0a0
-  - pcre2 >=10.49,<10.50.0a0
-  - libarchive >=3.8.11,<3.9.0a0
-  - lerc >=4.3.0,<5.0a0
+  - liblzma >=5.8.5,<6.0a0
+  - muparser >=2.3.5,<2.4.0a0
+  - geos >=3.15.1,<3.15.2.0a0
   - zstd >=1.6.0,<1.7.0a0
+  - libxml2
+  - libxml2-16 >=2.15.4
+  - libcurl >=8.24.0,<9.0a0
+  - json-c >=0.19,<0.20.0a0
+  - lerc >=4.3.0,<5.0a0
+  - openssl >=3.5.10,<4.0a0
+  - libdeflate >=1.27,<1.28.0a0
+  - libsqlite >=3.55.0,<4.0a0
+  - pcre2 >=10.49,<10.50.0a0
+  - libpng >=1.6.59,<1.7.0a0
+  - lz4-c >=1.11.1,<1.12.0a0
+  - libwebp-base >=1.6.0,<2.0a0
+  - libjxl >=0.13.0,<0.14.0a0
+  - libexpat >=2.11.0,<3.0a0
+  - proj >=9.9.0,<9.10.0a0
+  - giflib >=6.1.3,<6.2.0a0
+  - libarchive >=3.8.11,<3.9.0a0
+  - libspatialite >=5.1.0,<5.2.0a0
+  - blosc >=1.21.7,<2.0a0
+  - libiconv >=1.18,<2.0a0
   - xerces-c >=3.3.0,<3.4.0a0
   - libkml >=1.3.0,<1.4.0a0
   - libjpeg-turbo >=3.2.1,<4.0a0
-  - json-c >=0.19,<0.20.0a0
-  - libxml2
-  - libxml2-16 >=2.15.4
   - libzlib >=1.3.2,<2.0a0
-  - libspatialite >=5.1.0,<5.2.0a0
-  - muparser >=2.3.5,<2.4.0a0
-  - blosc >=1.21.7,<2.0a0
-  - libdeflate >=1.27,<1.28.0a0
-  - giflib >=6.1.3,<6.2.0a0
-  - openssl >=3.5.10,<4.0a0
-  - geos >=3.15.1,<3.15.2.0a0
-  - libexpat >=2.11.0,<3.0a0
-  - proj >=9.9.0,<9.10.0a0
-  - libsqlite >=3.55.0,<4.0a0
-  - libwebp-base >=1.6.0,<2.0a0
-  - libcurl >=8.23.0,<9.0a0
-  - libjxl >=0.13.0,<0.14.0a0
-  - libpng >=1.6.59,<1.7.0a0
-  - liblzma >=5.8.5,<6.0a0
-  - python_abi 3.12.* *_cp312
   - numpy >=1.25,<3
+  - python_abi 3.12.* *_cp312
   license: MIT
   license_family: MIT
   purls:
-  - pkg:pypi/gdal?source=hash-mapping
+  - pkg:pypi/gdal?source=compressed-mapping
   run_exports: {}
-  size: 2533381
-  timestamp: 1796715787808
-- conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.3-np2py313h1261f03_17.conda
-  sha256: 0349c7136e672086ec62cbada586f7e7f17bf9fecd801b3c54ac602d70c454b0
-  md5: e07a19178010d9d84d42d07c1e136fa6
+  size: 2535025
+  timestamp: 1797079800555
+- conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.4-np2py313h6248ca2_0.conda
+  sha256: 96bfac58e0944308fb7f7114ccdba1f2c8ba3839172e498329ff54d0ac30e83f
+  md5: 46e88d3983129d1b63006be4b0c80b68
   depends:
   - python
-  - libgdal-core 3.13.3.*
+  - libgdal-core 3.13.4.*
   - libstdcxx >=15
   - libgcc >=15
   - __glibc >=2.17,<3.0.a0
-  - lz4-c >=1.11.1,<1.12.0a0
-  - libiconv >=1.18,<2.0a0
-  - pcre2 >=10.49,<10.50.0a0
-  - libarchive >=3.8.11,<3.9.0a0
-  - lerc >=4.3.0,<5.0a0
+  - liblzma >=5.8.5,<6.0a0
+  - muparser >=2.3.5,<2.4.0a0
+  - geos >=3.15.1,<3.15.2.0a0
   - zstd >=1.6.0,<1.7.0a0
+  - libxml2
+  - libxml2-16 >=2.15.4
+  - libcurl >=8.24.0,<9.0a0
+  - json-c >=0.19,<0.20.0a0
+  - lerc >=4.3.0,<5.0a0
+  - openssl >=3.5.10,<4.0a0
+  - libdeflate >=1.27,<1.28.0a0
+  - libsqlite >=3.55.0,<4.0a0
+  - pcre2 >=10.49,<10.50.0a0
+  - libpng >=1.6.59,<1.7.0a0
+  - lz4-c >=1.11.1,<1.12.0a0
+  - libwebp-base >=1.6.0,<2.0a0
+  - libjxl >=0.13.0,<0.14.0a0
+  - libexpat >=2.11.0,<3.0a0
+  - proj >=9.9.0,<9.10.0a0
+  - giflib >=6.1.3,<6.2.0a0
+  - libarchive >=3.8.11,<3.9.0a0
+  - libspatialite >=5.1.0,<5.2.0a0
+  - blosc >=1.21.7,<2.0a0
+  - libiconv >=1.18,<2.0a0
   - xerces-c >=3.3.0,<3.4.0a0
   - libkml >=1.3.0,<1.4.0a0
   - libjpeg-turbo >=3.2.1,<4.0a0
-  - json-c >=0.19,<0.20.0a0
-  - libxml2
-  - libxml2-16 >=2.15.4
   - libzlib >=1.3.2,<2.0a0
-  - libspatialite >=5.1.0,<5.2.0a0
-  - muparser >=2.3.5,<2.4.0a0
-  - blosc >=1.21.7,<2.0a0
-  - libdeflate >=1.27,<1.28.0a0
-  - giflib >=6.1.3,<6.2.0a0
-  - openssl >=3.5.10,<4.0a0
-  - geos >=3.15.1,<3.15.2.0a0
-  - libexpat >=2.11.0,<3.0a0
-  - proj >=9.9.0,<9.10.0a0
-  - libsqlite >=3.55.0,<4.0a0
-  - libwebp-base >=1.6.0,<2.0a0
-  - libcurl >=8.23.0,<9.0a0
-  - libjxl >=0.13.0,<0.14.0a0
-  - libpng >=1.6.59,<1.7.0a0
-  - liblzma >=5.8.5,<6.0a0
   - python_abi 3.13.* *_cp313
   - numpy >=1.25,<3
   license: MIT
@@ -5372,45 +5372,45 @@ packages:
   purls:
   - pkg:pypi/gdal?source=hash-mapping
   run_exports: {}
-  size: 2522907
-  timestamp: 1796715787808
-- conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.3-np2py314he4b0b29_17.conda
-  sha256: 5405ce87f66f29d3c177d49d399cd836c51139e2a8bb69938972733cd84d9939
-  md5: 23e83d54f4de3e84ac6a5848d5b8f78c
+  size: 2523803
+  timestamp: 1797079800555
+- conda: https://repo.prefix.dev/conda-forge/linux-64/gdal-3.13.4-np2py314h3e8a85c_0.conda
+  sha256: 3dcce64a0c6cf4cc29deefffbbb73208a64705653d9331a6ccf494c2d6bd1443
+  md5: 1788e45c390fd7de22e9c7b5f7b82b4d
   depends:
   - python
-  - libgdal-core 3.13.3.*
+  - libgdal-core 3.13.4.*
   - libstdcxx >=15
   - libgcc >=15
   - __glibc >=2.17,<3.0.a0
-  - lz4-c >=1.11.1,<1.12.0a0
-  - libiconv >=1.18,<2.0a0
-  - pcre2 >=10.49,<10.50.0a0
-  - libarchive >=3.8.11,<3.9.0a0
-  - lerc >=4.3.0,<5.0a0
+  - liblzma >=5.8.5,<6.0a0
+  - muparser >=2.3.5,<2.4.0a0
+  - geos >=3.15.1,<3.15.2.0a0
   - zstd >=1.6.0,<1.7.0a0
+  - libxml2
+  - libxml2-16 >=2.15.4
+  - libcurl >=8.24.0,<9.0a0
+  - json-c >=0.19,<0.20.0a0
+  - lerc >=4.3.0,<5.0a0
+  - openssl >=3.5.10,<4.0a0
+  - libdeflate >=1.27,<1.28.0a0
+  - libsqlite >=3.55.0,<4.0a0
+  - pcre2 >=10.49,<10.50.0a0
+  - libpng >=1.6.59,<1.7.0a0
+  - lz4-c >=1.11.1,<1.12.0a0
+  - libwebp-base >=1.6.0,<2.0a0
+  - libjxl >=0.13.0,<0.14.0a0
+  - libexpat >=2.11.0,<3.0a0
+  - proj >=9.9.0,<9.10.0a0
+  - giflib >=6.1.3,<6.2.0a0
+  - libarchive >=3.8.11,<3.9.0a0
+  - libspatialite >=5.1.0,<5.2.0a0
+  - blosc >=1.21.7,<2.0a0
+  - libiconv >=1.18,<2.0a0
   - xerces-c >=3.3.0,<3.4.0a0
   - libkml >=1.3.0,<1.4.0a0
   - libjpeg-turbo >=3.2.1,<4.0a0
-  - json-c >=0.19,<0.20.0a0
-  - libxml2
-  - libxml2-16 >=2.15.4
   - libzlib >=1.3.2,<2.0a0
-  - libspatialite >=5.1.0,<5.2.0a0
-  - muparser >=2.3.5,<2.4.0a0
-  - blosc >=1.21.7,<2.0a0
-  - libdeflate >=1.27,<1.28.0a0
-  - giflib >=6.1.3,<6.2.0a0
-  - openssl >=3.5.10,<4.0a0
-  - geos >=3.15.1,<3.15.2.0a0
-  - libexpat >=2.11.0,<3.0a0
-  - proj >=9.9.0,<9.10.0a0
-  - libsqlite >=3.55.0,<4.0a0
-  - libwebp-base >=1.6.0,<2.0a0
-  - libcurl >=8.23.0,<9.0a0
-  - libjxl >=0.13.0,<0.14.0a0
-  - libpng >=1.6.59,<1.7.0a0
-  - liblzma >=5.8.5,<6.0a0
   - python_abi 3.14.* *_cp314
   - numpy >=1.25,<3
   license: MIT
@@ -5418,8 +5418,8 @@ packages:
   purls:
   - pkg:pypi/gdal?source=hash-mapping
   run_exports: {}
-  size: 2533737
-  timestamp: 1796715787808
+  size: 2536098
+  timestamp: 1797079800555
 - conda: https://repo.prefix.dev/conda-forge/linux-64/geoana-0.8.1-np2py312h2a48985_0.conda
   sha256: d72be8d9bbc3889935f0c235e778a1b061f7e997624296d4e3d782a9770b2020
   md5: b176c960e01b583d6820d5b3db5231d5
@@ -5977,82 +5977,82 @@ packages:
   run_exports: {}
   size: 401958
   timestamp: 1796236517341
-- conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_7.conda
-  sha256: e031634c3a928f9594eba868bc46ef5230d6571a364a0c63215b06c4563bfcea
-  md5: 735629b400b70eeab21a2ba8f5b1c2ce
+- conda: https://repo.prefix.dev/conda-forge/linux-64/libgcc-16.2.0-ha9f2e26_8.conda
+  sha256: 95d27d2942f5fc6e381bfd5e3113476aa67e92a79f74c482685fb423cc114618
+  md5: 0301913580532546d44d35f917044f76
   depends:
   - __glibc >=2.17,<3.0.a0
   - _openmp_mutex >=4.5
   constrains:
-  - libgcc-ng ==16.2.0=*_7
-  - libgomp 16.2.0 he0feb66_7
+  - libgcc-ng ==16.2.0=*_8
+  - libgomp 16.2.0 he0feb66_8
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   purls: []
   run_exports: {}
-  size: 1058444
-  timestamp: 1790303109576
-- conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.3-h312e237_17.conda
-  sha256: 7de06230ece2b5f0bc0b5d1cb56242822489556422660161bb7a7bc31948d1bf
-  md5: 9b388bb911a289349d42ebfb1aac0899
+  size: 1059928
+  timestamp: 1797026972308
+- conda: https://repo.prefix.dev/conda-forge/linux-64/libgdal-core-3.13.4-h312e237_0.conda
+  sha256: e5836a83f9c56fa028bb3e951ae63c2236725cf04e1cc6f8455e30011bcb3877
+  md5: bdee18ff73810957b89a3ef6c87b86b9
   depends:
   - libstdcxx >=15
   - libgcc >=15
   - __glibc >=2.17,<3.0.a0
-  - lz4-c >=1.11.1,<1.12.0a0
-  - libiconv >=1.18,<2.0a0
-  - pcre2 >=10.49,<10.50.0a0
-  - libarchive >=3.8.11,<3.9.0a0
-  - lerc >=4.3.0,<5.0a0
+  - liblzma >=5.8.5,<6.0a0
+  - muparser >=2.3.5,<2.4.0a0
+  - geos >=3.15.1,<3.15.2.0a0
   - zstd >=1.6.0,<1.7.0a0
+  - libxml2
+  - libxml2-16 >=2.15.4
+  - libcurl >=8.24.0,<9.0a0
+  - json-c >=0.19,<0.20.0a0
+  - lerc >=4.3.0,<5.0a0
+  - openssl >=3.5.10,<4.0a0
+  - libdeflate >=1.27,<1.28.0a0
+  - libsqlite >=3.55.0,<4.0a0
+  - pcre2 >=10.49,<10.50.0a0
+  - libpng >=1.6.59,<1.7.0a0
+  - lz4-c >=1.11.1,<1.12.0a0
+  - libwebp-base >=1.6.0,<2.0a0
+  - libjxl >=0.13.0,<0.14.0a0
+  - libexpat >=2.11.0,<3.0a0
+  - proj >=9.9.0,<9.10.0a0
+  - giflib >=6.1.3,<6.2.0a0
+  - libarchive >=3.8.11,<3.9.0a0
+  - libspatialite >=5.1.0,<5.2.0a0
+  - blosc >=1.21.7,<2.0a0
+  - libiconv >=1.18,<2.0a0
   - xerces-c >=3.3.0,<3.4.0a0
   - libkml >=1.3.0,<1.4.0a0
   - libjpeg-turbo >=3.2.1,<4.0a0
-  - json-c >=0.19,<0.20.0a0
-  - libxml2
-  - libxml2-16 >=2.15.4
   - libzlib >=1.3.2,<2.0a0
-  - libspatialite >=5.1.0,<5.2.0a0
-  - muparser >=2.3.5,<2.4.0a0
-  - blosc >=1.21.7,<2.0a0
-  - libdeflate >=1.27,<1.28.0a0
-  - giflib >=6.1.3,<6.2.0a0
-  - openssl >=3.5.10,<4.0a0
-  - geos >=3.15.1,<3.15.2.0a0
-  - libexpat >=2.11.0,<3.0a0
-  - proj >=9.9.0,<9.10.0a0
-  - libsqlite >=3.55.0,<4.0a0
-  - libwebp-base >=1.6.0,<2.0a0
-  - libcurl >=8.23.0,<9.0a0
-  - libjxl >=0.13.0,<0.14.0a0
-  - libpng >=1.6.59,<1.7.0a0
-  - liblzma >=5.8.5,<6.0a0
   constrains:
-  - libgdal 3.13.3.*
+  - libgdal 3.13.4.*
   license: MIT
   license_family: MIT
   purls: []
   run_exports:
     weak:
-    - libgdal-core >=3.13.3,<3.14.0a0
-  size: 15599578
-  timestamp: 1796715787808
-- conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_7.conda
-  sha256: 9682ae4dd11487e10b904b3cb3ab6379cad25233d45fdfdf90d54349df244494
-  md5: 3a8d285f5f22138ef826ad54cf267e73
+    - libgdal-core >=3.13.4,<3.14.0a0
+  size: 15612870
+  timestamp: 1797079800555
+- conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_8.conda
+  sha256: 9c0ced9f3957d7ca8da2990e8245ec3ef2284f52e8ee8390736f0a5a838c4617
+  md5: 57cf1f7b39cc78a32d8df6d87d925cb9
   depends:
-  - libgfortran5 16.2.0 h6b99dfc_7
+  - libgfortran5 16.2.0 h6b99dfc_8
   constrains:
-  - libgfortran-ng ==16.2.0=*_7
+  - libgfortran-ng ==16.2.0=*_8
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   purls: []
   run_exports: {}
-  size: 28571
-  timestamp: 1790303139904
-- conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_7.conda
-  sha256: 04dbab12c925b92977bb835dd2f5eda413607afa79f95a554e5a04b07a380322
-  md5: 7719ed7be38ad8c492c4bd5cc2bce0c4
+  size: 29857
+  timestamp: 1797026993483
+- conda: https://repo.prefix.dev/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_8.conda
+  sha256: e9a8cc72a0e8db37333c02db10a883b050d92e02b008b2902c1dcca2276048c1
+  md5: eefc399d747824569d876b1636e9a49f
   depends:
   - __glibc >=2.17,<3.0.a0
   - libgcc >=16.2.0
@@ -6062,11 +6062,11 @@ packages:
   license_family: GPL
   purls: []
   run_exports: {}
-  size: 2528180
-  timestamp: 1790303122004
-- conda: https://repo.prefix.dev/conda-forge/linux-64/libgomp-16.2.0-he0feb66_7.conda
-  sha256: 92a0bb350c7be6a4eedcb4e111c60aefd176018e6b1c009a6e025dbe9bbcd758
-  md5: d904c7ddd95e026254b4b80808ee9e12
+  size: 2528358
+  timestamp: 1797026979510
+- conda: https://repo.prefix.dev/conda-forge/linux-64/libgomp-16.2.0-he0feb66_8.conda
+  sha256: 66aa3729152f1bad108959d3000dd2bdb21115cf0a126a74c8b063acc8af5edd
+  md5: 67bdb8e76d3bec81156cb2c710969894
   depends:
   - __glibc >=2.17,<3.0.a0
   license: GPL-3.0-only WITH GCC-exception-3.1
@@ -6074,8 +6074,8 @@ packages:
   run_exports:
     strong:
     - _openmp_mutex >=4.5
-  size: 640566
-  timestamp: 1790303046034
+  size: 641820
+  timestamp: 1797026921317
 - conda: https://repo.prefix.dev/conda-forge/linux-64/libhwloc-2.15.0-default_hd7c4d0c_1001.conda
   sha256: a140f8b94caad6ea27e9deba66a74ae2566976591db8a867677c652add6ee5a0
   md5: 66c755b3bd9ec82308fa6ec7674f473f
@@ -6461,20 +6461,20 @@ packages:
     - libssh2 >=1.11.1,<2.0a0
   size: 311642
   timestamp: 1796413705033
-- conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_7.conda
-  sha256: fa7018298629fc429971fffd6ecba3d27a7b02e4e890d6a93ea01ffebe8cb745
-  md5: 9b6707e0caca917fa6ea9ee473f37a5d
+- conda: https://repo.prefix.dev/conda-forge/linux-64/libstdcxx-16.2.0-h934c35e_8.conda
+  sha256: c5b1574a8f1a09ef5bd949726861969e096cd6196e28bb423776156c4dc2a399
+  md5: bff637e9c25b6ebc1e67bbe5eddc8ef1
   depends:
   - __glibc >=2.17,<3.0.a0
-  - libgcc 16.2.0 ha9f2e26_7
+  - libgcc 16.2.0 ha9f2e26_8
   constrains:
-  - libstdcxx-ng ==16.2.0=*_7
+  - libstdcxx-ng ==16.2.0=*_8
   license: GPL-3.0-only WITH GCC-exception-3.1
   license_family: GPL
   purls: []
   run_exports: {}
-  size: 6615436
-  timestamp: 1790303132935
+  size: 6616511
+  timestamp: 1797026987181
 - conda: https://repo.prefix.dev/conda-forge/linux-64/libtiff-4.7.2-h57b6509_4.conda
   sha256: 8f75380893a07377126dd6577e9623036971b5876200a8e7ffb431cbb3966667
   md5: 68b327d713c5ecad1b1e55b19667cc27
@@ -7599,7 +7599,7 @@ packages:
   license: MIT
   license_family: MIT
   purls:
-  - pkg:pypi/pydiso?source=compressed-mapping
+  - pkg:pypi/pydiso?source=hash-mapping
   run_exports: {}
   size: 137195
   timestamp: 1790526780555
@@ -7719,7 +7719,7 @@ packages:
   license: BSD-2-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/python-mumps?source=compressed-mapping
+  - pkg:pypi/python-mumps?source=hash-mapping
   run_exports: {}
   size: 128590
   timestamp: 1790063397287
@@ -7739,7 +7739,7 @@ packages:
   license: BSD-2-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/python-mumps?source=compressed-mapping
+  - pkg:pypi/python-mumps?source=hash-mapping
   run_exports: {}
   size: 127681
   timestamp: 1790063401916
@@ -7759,7 +7759,7 @@ packages:
   license: BSD-2-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/python-mumps?source=compressed-mapping
+  - pkg:pypi/python-mumps?source=hash-mapping
   run_exports: {}
   size: 127368
   timestamp: 1790063402781
@@ -7847,10 +7847,11 @@ packages:
     - qhull >=2020.2,<2020.3.0a0
   size: 559232
   timestamp: 1793908291696
-- conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-hd6e31c0_1.conda
-  sha256: 01b3fe073a66e321970d09e04b388708f8cbdca5cdfbfcb7c9eeb470ad10383d
-  md5: 69c01c781e7c8190bbdaf79e3848c5ca
+- conda: https://repo.prefix.dev/conda-forge/linux-64/readline-8.3-h45f7bd0_2.conda
+  sha256: ccbf9d768e84148486f7145aafb4c2ded28c8ce507530b48df17a52a9167a9fb
+  md5: 2a6fecc9661378a6a5d79e8df9e2ed19
   depends:
+  - ncurses
   - __glibc >=2.17,<3.0.a0
   - libgcc >=15
   - ncurses >=6.6,<7.0a0
@@ -7860,8 +7861,8 @@ packages:
   run_exports:
     weak:
     - readline >=8.3,<9.0a0
-  size: 348899
-  timestamp: 1787033801506
+  size: 376984
+  timestamp: 1796991182402
 - conda: https://repo.prefix.dev/conda-forge/linux-64/rpds-py-2026.9.1-py312hc767a74_1.conda
   sha256: 9f1e73fb4e3405e83de8efda8f3e557dcd55a7e9276648a68945d13f3cb5ad2a
   md5: 971cd3dafd9a13ed9a8b7a5f64a7378a
@@ -8328,23 +8329,23 @@ packages:
   run_exports: {}
   size: 1166097
   timestamp: 1796286633344
-- conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.16.5-py312h1b36aeb_0.conda
-  sha256: e14355a179f8aadc4977c08ab48537c43b571e40490e2112bbef39eea8e2b9bf
-  md5: 7f46ccaf1e7142e09d9709f525695a97
+- conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.17.2-py312h1b36aeb_0.conda
+  sha256: 52148e5a6858702a24f6693fb27cbb149857a3673e739d8e813c07048f51563d
+  md5: 575f85d184cf9bffded207d6e9bda66b
   depends:
   - python
-  - libgcc >=15
   - __glibc >=2.17,<3.0.a0
+  - libgcc >=15
   - python_abi 3.12.* *_cp312
   license: BSD-3-Clause AND Apache-2.0 AND BSD-2-Clause AND MIT
   purls:
-  - pkg:pypi/turbohtml?source=hash-mapping
+  - pkg:pypi/turbohtml?source=compressed-mapping
   run_exports: {}
-  size: 2199847
-  timestamp: 1796917037148
-- conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.16.5-py313hd42f317_0.conda
-  sha256: b3bfa2586a5222a7ede1916bee821fbd7ec4b110343c1a2544b5bb5619dfb782
-  md5: a843a17ed68cd064f0baa58c43ae4f6c
+  size: 2208380
+  timestamp: 1797171592761
+- conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.17.2-py313hd42f317_0.conda
+  sha256: 7174af42946f7b3ee7268d3b5359e9a17cc9fdced72dcd5b39f5fd2f1dbf0a53
+  md5: 7af90e7dc418754f92b8c72754a5af7f
   depends:
   - python
   - __glibc >=2.17,<3.0.a0
@@ -8352,13 +8353,13 @@ packages:
   - python_abi 3.13.* *_cp313
   license: BSD-3-Clause AND Apache-2.0 AND BSD-2-Clause AND MIT
   purls:
-  - pkg:pypi/turbohtml?source=hash-mapping
+  - pkg:pypi/turbohtml?source=compressed-mapping
   run_exports: {}
-  size: 2202946
-  timestamp: 1796917048612
-- conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.16.5-py314hfe1a184_0.conda
-  sha256: b751b5be3f8fedbbd53b8cd7eac8953ae11598f0666a7f2a7ed2806000ca08a5
-  md5: b4fad4101741cf77b64ac2d97fb3317d
+  size: 2210692
+  timestamp: 1797171599609
+- conda: https://repo.prefix.dev/conda-forge/linux-64/turbohtml-1.17.2-py314hfe1a184_0.conda
+  sha256: 2dbe70eb6b56b268fd2b30afa4cf69d18bc1c2661f6e5bc36e9eb1c7f6eb14d1
+  md5: 590c6cf7b01afe1040830cf476bfcc9d
   depends:
   - python
   - __glibc >=2.17,<3.0.a0
@@ -8368,8 +8369,8 @@ packages:
   purls:
   - pkg:pypi/turbohtml?source=hash-mapping
   run_exports: {}
-  size: 2212519
-  timestamp: 1796917028958
+  size: 2219391
+  timestamp: 1797171601048
 - conda: https://repo.prefix.dev/conda-forge/linux-64/unicodedata2-18.0.0-py312h5cc1888_2.conda
   sha256: 96d855a952047bf5526675cda1d5f0733a60303263bd21f63c9bcc860983c297
   md5: 7c83608b38119102182ee1beaefcda43
@@ -8400,12 +8401,12 @@ packages:
     - uriparser >=1.0.3,<2.0a0
   size: 58956
   timestamp: 1796604113758
-- conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.14-he663f3b_0.conda
-  sha256: f45d9d5c3fbe744d0af2685137ed0db654d734e0b30910d89fe95b7b5048a04f
-  md5: 7333ff536b93c26dd59ee99ae32ad7c1
+- conda: https://repo.prefix.dev/conda-forge/linux-64/uv-0.13.15-he663f3b_0.conda
+  sha256: 07aa11af9631fb87e62ad8c71b1044c77850a38a1c16afdc8bad3df0f8f5271f
+  md5: 15a57274748118de9d8bb2f7a3e6a63e
   depends:
-  - libstdcxx >=15
   - libgcc >=15
+  - libstdcxx >=15
   - __glibc >=2.17,<3.0.a0
   - zstd >=1.6.0,<1.7.0a0
   constrains:
@@ -8413,8 +8414,8 @@ packages:
   license: Apache-2.0 OR MIT
   purls: []
   run_exports: {}
-  size: 15431536
-  timestamp: 1796919678343
+  size: 15555280
+  timestamp: 1797094089835
 - conda: https://repo.prefix.dev/conda-forge/linux-64/wcwidth-0.9.6-py311hd139983_0.conda
   noarch: python
   sha256: c2e41a9b12fd1a1878b8c9d6035b6b5034c040cefc8d46956f7459831dda137f
@@ -8445,7 +8446,7 @@ packages:
   license: BSD-2-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/wrapt?source=compressed-mapping
+  - pkg:pypi/wrapt?source=hash-mapping
   run_exports: {}
   size: 153549
   timestamp: 1793358802876
@@ -8460,7 +8461,7 @@ packages:
   license: BSD-2-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/wrapt?source=compressed-mapping
+  - pkg:pypi/wrapt?source=hash-mapping
   run_exports: {}
   size: 156433
   timestamp: 1793358801185
@@ -8837,8 +8838,7 @@ packages:
   - cached_property >=2.0.1,<2.0.2.0a0
   license: BSD-3-Clause
   license_family: BSD
-  purls:
-  - pkg:pypi/cached-property?source=compressed-mapping
+  purls: []
   run_exports: {}
   size: 3720
   timestamp: 1787678456483
@@ -8851,7 +8851,7 @@ packages:
   license: BSD-3-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/cached-property?source=compressed-mapping
+  - pkg:pypi/cached-property?source=hash-mapping
   run_exports: {}
   size: 16597
   timestamp: 1787678456483
@@ -9404,9 +9404,9 @@ packages:
   run_exports: {}
   size: 17397
   timestamp: 1737618427549
-- conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.21-pyh5ded981_0.conda
-  sha256: ec6a2dfb061a2a486adf44cf5d1af2dfd80459f2ad55d91c8ce1fe6957f8178f
-  md5: c2d55b698425d36ce568b03a8398ced5
+- conda: https://repo.prefix.dev/conda-forge/noarch/idna-3.22-pyh5ded981_0.conda
+  sha256: 5c3461e06b967cc5c10d44fd8808923e5e69bf8ba4e4c81d8a89035a60a0db05
+  md5: 9fdb75c6615e27bcc9334f8c7d929ee5
   depends:
   - python >=3.11
   - python
@@ -9415,8 +9415,8 @@ packages:
   purls:
   - pkg:pypi/idna?source=compressed-mapping
   run_exports: {}
-  size: 178905
-  timestamp: 1796396768088
+  size: 180228
+  timestamp: 1796998177875
 - conda: https://repo.prefix.dev/conda-forge/noarch/imageio-2.38.2-pyh5ded981_0.conda
   sha256: b46d91d9b2cffc42aef41b06db1f3b5e9a7c8be25adbc3612ebc02c5da41ebb4
   md5: f7d238aa9f5fb7f92e6deb97b0702c59
@@ -9962,7 +9962,7 @@ packages:
   license: BSD-3-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/jupyterlab?source=compressed-mapping
+  - pkg:pypi/jupyterlab?source=hash-mapping
   run_exports: {}
   size: 8071040
   timestamp: 1790019969317
@@ -10012,7 +10012,7 @@ packages:
   license: BSD-3-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/jupyterlab-widgets?source=compressed-mapping
+  - pkg:pypi/jupyterlab-widgets?source=hash-mapping
   run_exports: {}
   size: 219589
   timestamp: 1787045328396
@@ -10865,7 +10865,7 @@ packages:
   license: BSD-2-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/python-json-logger?source=hash-mapping
+  - pkg:pypi/python-json-logger?source=compressed-mapping
   run_exports: {}
   size: 19367
   timestamp: 1786872772907
@@ -10944,7 +10944,7 @@ packages:
   license: MIT
   license_family: MIT
   purls:
-  - pkg:pypi/pytz?source=compressed-mapping
+  - pkg:pypi/pytz?source=hash-mapping
   run_exports: {}
   size: 201878
   timestamp: 1793296577148
@@ -11182,9 +11182,9 @@ packages:
   run_exports: {}
   size: 28657
   timestamp: 1738440459037
-- conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.4-pyhd8ed1ab_0.conda
-  sha256: 126a18d23e6b804a2c2d38345fc25136c2228009077eaeb997564e68ef98bc09
-  md5: 809277cc13c229d4b08996f6d151a346
+- conda: https://repo.prefix.dev/conda-forge/noarch/soupsieve-4.1.5-pyhd8ed1ab_0.conda
+  sha256: 5aa925b2664dab74968f6b52cb7d160ae2808fd72846d0ec00b98a7affc7c86e
+  md5: 9c9b4d348e5f2f08d18a269c56a23995
   depends:
   - python >=3.11
   license: MIT
@@ -11192,8 +11192,8 @@ packages:
   purls:
   - pkg:pypi/soupsieve?source=compressed-mapping
   run_exports: {}
-  size: 60356
-  timestamp: 1796173741999
+  size: 60888
+  timestamp: 1797123845285
 - conda: https://repo.prefix.dev/conda-forge/noarch/sphinx-9.2.0-pyhc364b38_0.conda
   sha256: 43c6100fbd2980786c0d3dd3cc76906200597a5d6d83995cc0b8e5afbce00c71
   md5: c1dbc9be69a349a057de3ab17160c887
@@ -11429,22 +11429,23 @@ packages:
   run_exports: {}
   size: 37101
   timestamp: 1794307004320
-- conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.11.26-pyhc364b38_0.conda
-  sha256: 12ed23340540c353f5d00525eebc6a166030a4a0b06694d61f14586824ac1731
-  md5: fa0de58318d05c69f34d8642c5a4c2c1
+- conda: https://repo.prefix.dev/conda-forge/noarch/tifffile-2026.12.12-pyhc364b38_0.conda
+  sha256: 517ed6e5523f132e255694425688474c692ccf7e2662c427f4831105ea386b26
+  md5: 72ce5cf10b3ab0bb38986f6c48ed1268
   depends:
   - python >=3.12
   - numpy >=2.1
   - python
   constrains:
+  - imagecodecs >=2026.8.16
   - matplotlib-base >=3.3
   license: BSD-3-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/tifffile?source=compressed-mapping
+  - pkg:pypi/tifffile?source=hash-mapping
   run_exports: {}
-  size: 238143
-  timestamp: 1795777469479
+  size: 239163
+  timestamp: 1797158402045
 - conda: https://repo.prefix.dev/conda-forge/noarch/tomli-2.5.0-pyh5ded981_0.conda
   sha256: 93b6f517fb7adff00b62be02b798d384a1b34d0e368fdb576fb248bcb3bb9ec7
   md5: 36d6a162326c52d6339c8b606f43932d
@@ -11480,7 +11481,7 @@ packages:
   license: BSD-3-Clause
   license_family: BSD
   purls:
-  - pkg:pypi/toolz?source=compressed-mapping
+  - pkg:pypi/toolz?source=hash-mapping
   run_exports: {}
   size: 56736
   timestamp: 1791368097449
@@ -12401,41 +12402,41 @@ packages:
     - freexl >=2.0.0,<3.0a0
   size: 86923
   timestamp: 1789587314408
-- conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.3-np2py312h0b50ce4_17.conda
-  sha256: 4ca7894c9ea43d389dad16d83b4f3577c2b486572cd06518d27f1d4403e5ab27
-  md5: 185e1221e73c8cd6afe84f1bacc2fecd
+- conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.4-np2py312h17e680a_0.conda
+  sha256: aab07624084b2919544a92d9995cbe8bf3621a8896b0315635b8099c73cd7b37
+  md5: dbfb0d236001e9607efeecbbd5c02d94
   depends:
   - python
-  - libgdal-core 3.13.3.*
+  - libgdal-core 3.13.4.*
   - vc >=14.3,<15
   - vc14_runtime >=14.44.35211
   - ucrt >=10.0.20348.0
-  - lerc >=4.3.0,<5.0a0
-  - zstd >=1.6.0,<1.7.0a0
-  - lz4-c >=1.11.1,<1.12.0a0
-  - libarchive >=3.8.11,<3.9.0a0
-  - libsqlite >=3.55.0,<4.0a0
+  - openssl >=3.5.10,<4.0a0
   - libspatialite >=5.1.0,<5.2.0a0
-  - proj >=9.9.0,<9.10.0a0
-  - libcurl >=8.23.0,<9.0a0
   - libexpat >=2.11.0,<3.0a0
-  - pcre2 >=10.49,<10.50.0a0
+  - libsqlite >=3.55.0,<4.0a0
+  - liblzma >=5.8.5,<6.0a0
+  - libwebp-base >=1.6.0,<2.0a0
+  - libzlib >=1.3.2,<2.0a0
+  - libdeflate >=1.27,<1.28.0a0
+  - libkml >=1.3.0,<1.4.0a0
+  - muparser >=2.3.5,<2.4.0a0
+  - libarchive >=3.8.11,<3.9.0a0
+  - libpng >=1.6.59,<1.7.0a0
+  - blosc >=1.21.7,<2.0a0
   - libxml2
   - libxml2-16 >=2.15.4
-  - liblzma >=5.8.5,<6.0a0
   - xerces-c >=3.3.0,<3.4.0a0
-  - openssl >=3.5.10,<4.0a0
-  - geos >=3.15.1,<3.15.2.0a0
-  - libiconv >=1.18,<2.0a0
-  - muparser >=2.3.5,<2.4.0a0
-  - libwebp-base >=1.6.0,<2.0a0
-  - libkml >=1.3.0,<1.4.0a0
-  - blosc >=1.21.7,<2.0a0
-  - libdeflate >=1.27,<1.28.0a0
-  - libjxl >=0.13.0,<0.14.0a0
-  - libzlib >=1.3.2,<2.0a0
-  - libpng >=1.6.59,<1.7.0a0
+  - proj >=9.9.0,<9.10.0a0
+  - lerc >=4.3.0,<5.0a0
   - libjpeg-turbo >=3.2.1,<4.0a0
+  - geos >=3.15.1,<3.15.2.0a0
+  - pcre2 >=10.49,<10.50.0a0
+  - libcurl >=8.24.0,<9.0a0
+  - libiconv >=1.18,<2.0a0
+  - zstd >=1.6.0,<1.7.0a0
+  - libjxl >=0.13.0,<0.14.0a0
+  - lz4-c >=1.11.1,<1.12.0a0
   - numpy >=1.25,<3
   - python_abi 3.12.* *_cp312
   license: MIT
@@ -12443,87 +12444,87 @@ packages:
   purls:
   - pkg:pypi/gdal?source=hash-mapping
   run_exports: {}
-  size: 2337862
-  timestamp: 1796715862996
-- conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.3-np2py313h65c7fdd_17.conda
-  sha256: e7b6408065d3b6331ee4a87e22c7bd64d0c2b5704800e921a54b3d654f18a2be
-  md5: 7036a8e61a4b7e2ba2ce7a108533028a
+  size: 2338299
+  timestamp: 1797079870233
+- conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.4-np2py313h3c59dba_0.conda
+  sha256: dbd17ebd5728eba112dbda7b987e9b8152b1f55f76a4ccd86664e47c85c62282
+  md5: f6baf2e44fc80c058a27520ef98df2ee
   depends:
   - python
-  - libgdal-core 3.13.3.*
+  - libgdal-core 3.13.4.*
   - vc >=14.3,<15
   - vc14_runtime >=14.44.35211
   - ucrt >=10.0.20348.0
-  - lerc >=4.3.0,<5.0a0
-  - zstd >=1.6.0,<1.7.0a0
-  - lz4-c >=1.11.1,<1.12.0a0
-  - libarchive >=3.8.11,<3.9.0a0
-  - libsqlite >=3.55.0,<4.0a0
+  - openssl >=3.5.10,<4.0a0
   - libspatialite >=5.1.0,<5.2.0a0
-  - proj >=9.9.0,<9.10.0a0
-  - libcurl >=8.23.0,<9.0a0
   - libexpat >=2.11.0,<3.0a0
-  - pcre2 >=10.49,<10.50.0a0
+  - libsqlite >=3.55.0,<4.0a0
+  - liblzma >=5.8.5,<6.0a0
+  - libwebp-base >=1.6.0,<2.0a0
+  - libzlib >=1.3.2,<2.0a0
+  - libdeflate >=1.27,<1.28.0a0
+  - libkml >=1.3.0,<1.4.0a0
+  - muparser >=2.3.5,<2.4.0a0
+  - libarchive >=3.8.11,<3.9.0a0
+  - libpng >=1.6.59,<1.7.0a0
+  - blosc >=1.21.7,<2.0a0
   - libxml2
   - libxml2-16 >=2.15.4
-  - liblzma >=5.8.5,<6.0a0
   - xerces-c >=3.3.0,<3.4.0a0
-  - openssl >=3.5.10,<4.0a0
-  - geos >=3.15.1,<3.15.2.0a0
-  - libiconv >=1.18,<2.0a0
-  - muparser >=2.3.5,<2.4.0a0
-  - libwebp-base >=1.6.0,<2.0a0
-  - libkml >=1.3.0,<1.4.0a0
-  - blosc >=1.21.7,<2.0a0
-  - libdeflate >=1.27,<1.28.0a0
-  - libjxl >=0.13.0,<0.14.0a0
-  - libzlib >=1.3.2,<2.0a0
-  - libpng >=1.6.59,<1.7.0a0
+  - proj >=9.9.0,<9.10.0a0
+  - lerc >=4.3.0,<5.0a0
   - libjpeg-turbo >=3.2.1,<4.0a0
-  - numpy >=1.25,<3
+  - geos >=3.15.1,<3.15.2.0a0
+  - pcre2 >=10.49,<10.50.0a0
+  - libcurl >=8.24.0,<9.0a0
+  - libiconv >=1.18,<2.0a0
+  - zstd >=1.6.0,<1.7.0a0
+  - libjxl >=0.13.0,<0.14.0a0
+  - lz4-c >=1.11.1,<1.12.0a0
   - python_abi 3.13.* *_cp313
+  - numpy >=1.25,<3
   license: MIT
   license_family: MIT
   purls:
   - pkg:pypi/gdal?source=hash-mapping
   run_exports: {}
-  size: 2328954
-  timestamp: 1796715862996
-- conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.3-np2py314ha89a96e_17.conda
-  sha256: c140f62537cf21a1528a8509560e1c8f900191be1c3a0f9d887c2f7787730067
-  md5: a1a44972b9e9febb714a81d83e4e8718
+  size: 2330291
+  timestamp: 1797079870233
+- conda: https://repo.prefix.dev/conda-forge/win-64/gdal-3.13.4-np2py314h5e8e15a_0.conda
+  sha256: 8c0c7aa0387f665bd534917b8b31ea57d8c986ccfbb1a02f48343be944f482dd
+  md5: e050119f8cd7530f691918ca0d72cbd7
   depends:
   - python
-  - libgdal-core 3.13.3.*
+  - libgdal-core 3.13.4.*
   - vc >=14.3,<15
   - vc14_runtime >=14.44.35211
   - ucrt >=10.0.20348.0
-  - lerc >=4.3.0,<5.0a0
-  - zstd >=1.6.0,<1.7.0a0
-  - lz4-c >=1.11.1,<1.12.0a0
-  - libarchive >=3.8.11,<3.9.0a0
-  - libsqlite >=3.55.0,<4.0a0
+  - openssl >=3.5.10,<4.0a0
   - libspatialite >=5.1.0,<5.2.0a0
-  - proj >=9.9.0,<9.10.0a0
-  - libcurl >=8.23.0,<9.0a0
   - libexpat >=2.11.0,<3.0a0
-  - pcre2 >=10.49,<10.50.0a0
+  - libsqlite >=3.55.0,<4.0a0
+  - liblzma >=5.8.5,<6.0a0
+  - libwebp-base >=1.6.0,<2.0a0
+  - libzlib >=1.3.2,<2.0a0
+  - libdeflate >=1.27,<1.28.0a0
+  - libkml >=1.3.0,<1.4.0a0
+  - muparser >=2.3.5,<2.4.0a0
+  - libarchive >=3.8.11,<3.9.0a0
+  - libpng >=1.6.59,<1.7.0a0
+  - blosc >=1.21.7,<2.0a0
   - libxml2
   - libxml2-16 >=2.15.4
-  - liblzma >=5.8.5,<6.0a0
   - xerces-c >=3.3.0,<3.4.0a0
-  - openssl >=3.5.10,<4.0a0
-  - geos >=3.15.1,<3.15.2.0a0
-  - libiconv >=1.18,<2.0a0
-  - muparser >=2.3.5,<2.4.0a0
-  - libwebp-base >=1.6.0,<2.0a0
-  - libkml >=1.3.0,<1.4.0a0
-  - blosc >=1.21.7,<2.0a0
-  - libdeflate >=1.27,<1.28.0a0
-  - libjxl >=0.13.0,<0.14.0a0
-  - libzlib >=1.3.2,<2.0a0
-  - libpng >=1.6.59,<1.7.0a0
+  - proj >=9.9.0,<9.10.0a0
+  - lerc >=4.3.0,<5.0a0
   - libjpeg-turbo >=3.2.1,<4.0a0
+  - geos >=3.15.1,<3.15.2.0a0
+  - pcre2 >=10.49,<10.50.0a0
+  - libcurl >=8.24.0,<9.0a0
+  - libiconv >=1.18,<2.0a0
+  - zstd >=1.6.0,<1.7.0a0
+  - libjxl >=0.13.0,<0.14.0a0
+  - lz4-c >=1.11.1,<1.12.0a0
   - numpy >=1.25,<3
   - python_abi 3.14.* *_cp314
   license: MIT
@@ -12531,8 +12532,8 @@ packages:
   purls:
   - pkg:pypi/gdal?source=hash-mapping
   run_exports: {}
-  size: 2337302
-  timestamp: 1796715862996
+  size: 2339313
+  timestamp: 1797079870233
 - conda: https://repo.prefix.dev/conda-forge/win-64/geoana-0.8.1-np2py312h7c90ba1_0.conda
   sha256: 4c927e47088b0ef995541d0aa87b24a42f7ecb3da19fca4d35ed5b781ea5b8bd
   md5: d69303fbdcc40be8b3025b3f6f704e26
@@ -13003,49 +13004,49 @@ packages:
   run_exports: {}
   size: 353543
   timestamp: 1796236574276
-- conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.3-hc750d8e_17.conda
-  sha256: 88fdb19c248a5b5bd1319a3274aee8fe3e70e3df49b578afb455ca729c2be51c
-  md5: 562477de0d926dc8e0172b38f3abce54
+- conda: https://repo.prefix.dev/conda-forge/win-64/libgdal-core-3.13.4-hc750d8e_0.conda
+  sha256: 89ea1f56b2ce6a616a4ec82f34eab05925e937115253a7bdc5b0c6efa49e80b8
+  md5: eff970a3ea6b667d75947ead1097a58c
   depends:
   - vc >=14.3,<15
   - vc14_runtime >=14.44.35211
   - ucrt >=10.0.20348.0
-  - lerc >=4.3.0,<5.0a0
-  - zstd >=1.6.0,<1.7.0a0
-  - lz4-c >=1.11.1,<1.12.0a0
-  - libarchive >=3.8.11,<3.9.0a0
-  - libsqlite >=3.55.0,<4.0a0
+  - openssl >=3.5.10,<4.0a0
   - libspatialite >=5.1.0,<5.2.0a0
-  - proj >=9.9.0,<9.10.0a0
-  - libcurl >=8.23.0,<9.0a0
   - libexpat >=2.11.0,<3.0a0
-  - pcre2 >=10.49,<10.50.0a0
+  - libsqlite >=3.55.0,<4.0a0
+  - liblzma >=5.8.5,<6.0a0
+  - libwebp-base >=1.6.0,<2.0a0
+  - libzlib >=1.3.2,<2.0a0
+  - libdeflate >=1.27,<1.28.0a0
+  - libkml >=1.3.0,<1.4.0a0
+  - muparser >=2.3.5,<2.4.0a0
+  - libarchive >=3.8.11,<3.9.0a0
+  - libpng >=1.6.59,<1.7.0a0
+  - blosc >=1.21.7,<2.0a0
   - libxml2
   - libxml2-16 >=2.15.4
-  - liblzma >=5.8.5,<6.0a0
   - xerces-c >=3.3.0,<3.4.0a0
-  - openssl >=3.5.10,<4.0a0
-  - geos >=3.15.1,<3.15.2.0a0
-  - libiconv >=1.18,<2.0a0
-  - muparser >=2.3.5,<2.4.0a0
-  - libwebp-base >=1.6.0,<2.0a0
-  - libkml >=1.3.0,<1.4.0a0
-  - blosc >=1.21.7,<2.0a0
-  - libdeflate >=1.27,<1.28.0a0
-  - libjxl >=0.13.0,<0.14.0a0
-  - libzlib >=1.3.2,<2.0a0
-  - libpng >=1.6.59,<1.7.0a0
+  - proj >=9.9.0,<9.10.0a0
+  - lerc >=4.3.0,<5.0a0
   - libjpeg-turbo >=3.2.1,<4.0a0
+  - geos >=3.15.1,<3.15.2.0a0
+  - pcre2 >=10.49,<10.50.0a0
+  - libcurl >=8.24.0,<9.0a0
+  - libiconv >=1.18,<2.0a0
+  - zstd >=1.6.0,<1.7.0a0
+  - libjxl >=0.13.0,<0.14.0a0
+  - lz4-c >=1.11.1,<1.12.0a0
   constrains:
-  - libgdal 3.13.3.*
+  - libgdal 3.13.4.*
   license: MIT
   license_family: MIT
   purls: []
   run_exports:
     weak:
-    - libgdal-core >=3.13.3,<3.14.0a0
-  size: 11747665
-  timestamp: 1796715862996
+    - libgdal-core >=3.13.4,<3.14.0a0
+  size: 11751953
+  timestamp: 1797079870233
 - conda: https://repo.prefix.dev/conda-forge/win-64/libhwloc-2.15.0-default_hae90fe0_1001.conda
   sha256: 240368b73a984a1812dab5f7964ed03304950ad97466cd7ee347df9cc707629d
   md5: b679b0f76b152d40294fa4e43cabfd4a
@@ -14420,7 +14421,7 @@ packages:
   license: MIT
   license_family: MIT
   purls:
-  - pkg:pypi/pydiso?source=compressed-mapping
+  - pkg:pypi/pydiso?source=hash-mapping
   run_exports: {}
   size: 127612
   timestamp: 1790526783432
@@ -15216,9 +15217,9 @@ packages:
   run_exports: {}
   size: 1167902
   timestamp: 1796286626889
-- conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.16.5-py312hf7cb1f0_0.conda
-  sha256: f22db211680bc87a4387c449af45f2615ebac4c91a10dcbea48b722b0b633410
-  md5: 2db425ab84f4bfc2248c03a6edfba65e
+- conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.17.2-py312hf7cb1f0_0.conda
+  sha256: 21bc6af1d4581efddb687213068294ca85d5e4fb76e94a66efb87feec618ffee
+  md5: 778ef9d6873046288cc8c59828863215
   depends:
   - python
   - vc >=14.3,<15
@@ -15227,13 +15228,13 @@ packages:
   - python_abi 3.12.* *_cp312
   license: BSD-3-Clause AND Apache-2.0 AND BSD-2-Clause AND MIT
   purls:
-  - pkg:pypi/turbohtml?source=hash-mapping
+  - pkg:pypi/turbohtml?source=compressed-mapping
   run_exports: {}
-  size: 1909302
-  timestamp: 1796917044986
-- conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.16.5-py313hf303900_0.conda
-  sha256: 092ce442b86b68946fc79ae93cb2ff37556b8399d8e05a64280079218dd25525
-  md5: 07b2c803ee2cc74a9e6fb4dc3b0049da
+  size: 1923214
+  timestamp: 1797171592322
+- conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.17.2-py313hf303900_0.conda
+  sha256: 2efd4abdd191a309f5b4063226189f2a1d833bc2835588124640c7d1e1cc8e7f
+  md5: d7c99eeda7a635783e9f0f1904cff45d
   depends:
   - python
   - vc >=14.3,<15
@@ -15244,11 +15245,11 @@ packages:
   purls:
   - pkg:pypi/turbohtml?source=hash-mapping
   run_exports: {}
-  size: 1909679
-  timestamp: 1796917030812
-- conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.16.5-py314hccb96ef_0.conda
-  sha256: 7dcb41efa6a158b54e2aa8a6075faa1669254dd57b5a96eb23b70d2596990e05
-  md5: 0309fd61259f3b7e5999d0b024b34c81
+  size: 1926350
+  timestamp: 1797171593731
+- conda: https://repo.prefix.dev/conda-forge/win-64/turbohtml-1.17.2-py314hccb96ef_0.conda
+  sha256: a87e9938687ea56376e2bc24a1a84005a8fc56bf597f77ed95c81f349eed67b2
+  md5: fdf7c3ed3808cb39604c13fa5dafc143
   depends:
   - python
   - vc >=14.3,<15
@@ -15259,8 +15260,8 @@ packages:
   purls:
   - pkg:pypi/turbohtml?source=hash-mapping
   run_exports: {}
-  size: 1923761
-  timestamp: 1796917039746
+  size: 1931979
+  timestamp: 1797171591445
 - conda: https://repo.prefix.dev/conda-forge/win-64/ucrt-10.0.28000.0-h57928b3_0.conda
   sha256: 46c94185993682f9173d51757b10e4d1856b5c32bc9e4fc77f6be5bba9a14e77
   md5: f7eae9950f06afeeb0c2429efd1722f1
@@ -15303,9 +15304,9 @@ packages:
     - uriparser >=1.0.3,<2.0a0
   size: 58077
   timestamp: 1796604101070
-- conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.14-hd055ec7_0.conda
-  sha256: 0761ea8696a7dbcab0a1518891186f283ef1be397487818ec8bbde2541f60775
-  md5: 91ec8fa0fe58cfb17bc42150d72ba310
+- conda: https://repo.prefix.dev/conda-forge/win-64/uv-0.13.15-hd055ec7_0.conda
+  sha256: be4fdf81f59babc82cadecb65643e5e687bcd51e59b4c5441f1a3020c600991a
+  md5: 3c10c7b18c190cec35c92762050c1bd0
   depends:
   - vc >=14.3,<15
   - vc14_runtime >=14.44.35211
@@ -15314,8 +15315,8 @@ packages:
   license: Apache-2.0 OR MIT
   purls: []
   run_exports: {}
-  size: 13963539
-  timestamp: 1796919698972
+  size: 14123469
+  timestamp: 1797094100177
 - conda: https://repo.prefix.dev/conda-forge/win-64/vc-14.5-h17caf24_46.conda
   sha256: 791a1c2304b9bf130e83e9a2bf623271453d4d1ad3add64aeef573cca9664245
   md5: 27d9610abc5e8d10949e49a1bf44aaaf

@@ -52,6 +52,7 @@ dependencies = [
     "openpyxl>=3.1.2,==3.*",
     "pandas>=2.3.3,==2.*",
     "pydantic==2.12.*",
+    "pywebview==6.*",
     "rtree==1.4.*",
     "scikit-learn==1.8.*",
     "scipy==1.17.*",
@@ -67,9 +68,6 @@ dependencies = [
     "dash-daq==0.6.*",
     "waitress>=3.0.2,==3.*",
 ]
-
-[project.optional-dependencies]
-webview = ["pywebview==6.*"]
 
 [project.urls]
 repository = "https://github.com/MiraGeoscience/geoapps"

@@ -46,6 +46,7 @@ pandas = ">=2.3.3, 2.*"
 pydantic = "2.12.*"
 pydiso = ">=0.3.1, 0.3.*"
 python-mumps = "0.0.6.*"
+pywebview = "6.*"
 rtree = "1.4.*"
 scikit-learn = "1.8.*"
 scipy = "1.17.*"
@@ -78,13 +79,13 @@ simpeg-drivers = ">=0.6.0,==0.6.*"
 # simpeg-drivers = { git = "https://github.com/MiraGeoscience/simpeg-drivers.git", rev = "main" }
 
 [environments]
-default = { features = ["py312", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint", "dev", "root"], solve-group = "py312" }
-py312 = { features = ["py312", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint", "root"], solve-group = "py312" }
-py313 = { features = ["py313", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint", "root"], solve-group = "py313" }
-py314 = { features = ["py314", "mira-pypi", "conda-rt", "webview", "test", "optional-io", "lint", "root"], solve-group = "py314" }
-runtime = { features = ["py312", "mira-pypi", "conda-rt", "webview", "optional-io", "root"], solve-group = "py312" }
-runtime-py313 = { features = ["py313", "mira-pypi", "conda-rt", "webview", "optional-io", "root"], solve-group = "py313" }
-runtime-py314 = { features = ["py314", "mira-pypi", "conda-rt", "webview", "optional-io", "root"], solve-group = "py314" }
+default = { features = ["py312", "mira-pypi", "conda-rt", "test", "optional-io", "lint", "dev", "root"], solve-group = "py312" }
+py312 = { features = ["py312", "mira-pypi", "conda-rt", "test", "optional-io", "lint", "root"], solve-group = "py312" }
+py313 = { features = ["py313", "mira-pypi", "conda-rt", "test", "optional-io", "lint", "root"], solve-group = "py313" }
+py314 = { features = ["py314", "mira-pypi", "conda-rt", "test", "optional-io", "lint", "root"], solve-group = "py314" }
+runtime = { features = ["py312", "mira-pypi", "conda-rt", "optional-io", "root"], solve-group = "py312" }
+runtime-py313 = { features = ["py313", "mira-pypi", "conda-rt", "optional-io", "root"], solve-group = "py313" }
+runtime-py314 = { features = ["py314", "mira-pypi", "conda-rt", "optional-io", "root"], solve-group = "py314" }
 docs = { features = ["py314", "docs", "root"], no-default-feature = true }
 
 [constraints]
@@ -123,9 +124,6 @@ pymatsolver = "0.3.*"
 scikit-image = "0.26.*"
 widgetsnbextension = "*"
 zarr = ">=2.14.2, 2.14.*"
-
-[feature.webview.dependencies]
-pywebview = "6.*"
 
 # Optional, for the Coordinate Transformation and Export apps
 [feature.optional-io.dependencies]
