@@ -64,6 +64,13 @@ repos:
     -   id: check-commit-msg
 -   repo: local
     hooks:
+    -   id: clear-notebooks
+        name: clear notebook outputs
+        entry: pixi run --as-is python -m nbconvert --clear-output --inplace
+        language: system
+        files: \.ipynb$
+        exclude: ^docs/
+        stages: [pre-commit]
     -   id: pylint
         name: pylint
         entry: pixi run --as-is lint

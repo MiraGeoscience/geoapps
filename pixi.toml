@@ -204,6 +204,10 @@ description = "Start the geoapps notebooks"
 depends-on = ["_install-root-no-deps"]
 cmd = "python -m geoapps.scripts.start_notebook"
 
+[tasks.clear-notebooks]
+description = "Clear outputs and execution counts in geoapps, tests, and geoapps-assets notebooks"
+cmd = "python -m nbconvert --clear-output --inplace --NbConvertApp.recursive_glob=True \"geoapps/**/*.ipynb\" \"tests/**/*.ipynb\" \"geoapps-assets/**/*.ipynb\""
+
 [tasks.test-pyvers]
 description = "Run tests across supported Python versions"
 depends-on = [
