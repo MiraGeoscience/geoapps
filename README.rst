@@ -56,9 +56,9 @@ Installation
 
 It can be installed as such in the usual way with ``pip``, ``uv``, or ``conda``::
 
-    pip install curve-apps
-    uv pip install curve-apps
-    conda install -c conda-forge curve-apps
+    pip install geoapps
+    uv pip install geopps
+    conda install -c conda-forge geoapps
 
 It can also be installed with ``pip`` or ``uv`` by pointing either to a local source directory
 or to a Git reference (branch or tag). See the pip or uv documentation for details.
