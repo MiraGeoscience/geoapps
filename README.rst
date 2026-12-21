@@ -57,7 +57,7 @@ Installation
 It can be installed as such in the usual way with ``pip``, ``uv``, or ``conda``::
 
     pip install geoapps
-    uv pip install geopps
+    uv pip install geoapps
     conda install -c conda-forge geoapps
 
 It can also be installed with ``pip`` or ``uv`` by pointing either to a local source directory
