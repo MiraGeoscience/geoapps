@@ -1249,7 +1249,7 @@ class InversionApp(PlotSelection2D):
         Get the updated options from the widgets
         """
         ui_json = self.params.get_default_ui_json()
-        param_dict = self.params._recursive_flatten(
+        param_dict = self.params._recursive_flatten(  # pylint: disable=protected-access
             self.params.model_dump(exclude_unset=False), ui_json
         )
 

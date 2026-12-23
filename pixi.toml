@@ -1,0 +1,231 @@
+[workspace]
+name = "geoapps"
+requires-pixi = ">=0.86.0"
+channels = ["https://repo.prefix.dev/conda-forge"]
+platforms = ["win-64", "linux-64"]
+
+[workspace.exclude-newer]
+cutoff = "8d"
+
+[workspace.exclude-newer.exemptions]
+# from Mira sources
+curve-apps = "*"
+geoapps-utils = "*"
+geoh5py = "*"
+grid-apps = "*"
+mira-simpeg = "*"
+simpeg-drivers = "*"
+surface-apps = "*"
+
+[workspace.pypi-exclude-newer.exemptions]
+# from Mira sources
+curve-apps = "*"
+geoapps-utils = "*"
+geoh5py = "*"
+grid-apps = "*"
+mira-simpeg = "*"
+simpeg-drivers = "*"
+surface-apps = "*"
+
+[activation.env]
+PYTHONNOUSERSITE = "1"
+
+[dependencies]
+# Direct runtime dependencies
+dask-core = "2026.1.*"
+discretize = "0.12.*"
+distributed = "2026.1.*"  # GHSA-c336-7962-wfj2
+ipyfilechooser = "0.6.*"
+ipywidgets = ">=8.1.8, 8.1.*"
+libblas = { version = "*", build = "*mkl" }  # MKL, as used by simpeg
+matplotlib-base = ">=3.10.4, 3.10.*"
+notebook = ">=7.5.7, 7.5.*"
+numpy = ">=2.4.2, 2.4.*"
+openpyxl = ">=3.1.2, 3.*"
+pandas = ">=2.3.3, 2.*"
+pydantic = "2.12.*"
+pydiso = ">=0.3.1, 0.3.*"
+python-mumps = "0.0.6.*"
+pywebview = "6.*"
+rtree = "1.4.*"
+scikit-learn = "1.8.*"
+scipy = "1.17.*"
+tqdm = ">=4.66.1, 4.*"
+trimesh = ">=4.1.3, 4.1.*"
+# Dash
+dash = ">=3.4.0, 3.*"
+dash-ag-grid = ">=32.3.1, 32.*"
+dash-bootstrap-components = ">=2.0.3, 2.*"
+dash-daq = "0.6.*"
+waitress = ">=3.0.2, 3.*"
+
+[pypi-dependencies]
+# see feature "mira-pypi"
+
+[feature.mira-pypi.pypi-dependencies]
+geoh5py = ">=0.14.0,==0.14.*"
+# geoh5py = { git = "https://github.com/MiraGeoscience/geoh5py.git", rev = "main" }
+grid-apps = ">=0.3.0,==0.3.*"
+# grid-apps = { git = "https://github.com/MiraGeoscience/grid-apps.git", rev = "main" }
+geoapps-utils = ">=0.8.0,==0.8.*"
+# geoapps-utils = { git = "https://github.com/MiraGeoscience/geoapps-utils.git", rev = "main" }
+mira-simpeg = { version = ">=0.26.0.1,==0.26.0.*", extras = ["dask"] }
+# mira-simpeg = { git = "https://github.com/MiraGeoscience/simpeg.git", rev = "main", extras = ["dask"] }
+curve-apps = ">=0.5.0,==0.5.*"
+# curve-apps = { git = "https://github.com/MiraGeoscience/curve-apps.git", rev = "main" }
+surface-apps = ">=0.2.0,==0.2.*"
+# surface-apps = { git = "https://github.com/MiraGeoscience/surface-apps.git", rev = "main" }
+simpeg-drivers = ">=0.6.0,==0.6.*"
+# simpeg-drivers = { git = "https://github.com/MiraGeoscience/simpeg-drivers.git", rev = "main" }
+
+[environments]
+default = { features = ["py312", "mira-pypi", "conda-rt", "test", "optional-io", "lint", "dev", "root"], solve-group = "py312" }
+py312 = { features = ["py312", "mira-pypi", "conda-rt", "test", "optional-io", "lint", "root"], solve-group = "py312" }
+py313 = { features = ["py313", "mira-pypi", "conda-rt", "test", "optional-io", "lint", "root"], solve-group = "py313" }
+py314 = { features = ["py314", "mira-pypi", "conda-rt", "test", "optional-io", "lint", "root"], solve-group = "py314" }
+runtime = { features = ["py312", "mira-pypi", "conda-rt", "optional-io", "root"], solve-group = "py312" }
+runtime-py313 = { features = ["py313", "mira-pypi", "conda-rt", "optional-io", "root"], solve-group = "py313" }
+runtime-py314 = { features = ["py314", "mira-pypi", "conda-rt", "optional-io", "root"], solve-group = "py314" }
+docs = { features = ["py314", "docs", "root"], no-default-feature = true }
+
+[constraints]
+# Security floors
+python = ">=3.12.16,<3.13|>=3.13.18,<3.14|>=3.14.10"  # CVE-2026-115557
+certifi = ">=2026.10.19"  # GHSA-6q48-6c7w-9gw2
+msgpack-python = ">=1.2.3, 1.*"  # GHSA-j586-36cw-2gc2
+setuptools = ">=84.1.0"  # GHSA-xmj3-9gf7-h52w
+tornado = ">=6.6.1, 6.*"  # GHSA-5cjw-f85j-cv6r
+urllib3 = ">=2.8.0, 2.*"  # GHSA-gh4c-6fx4-qh6g
+werkzeug = ">=3.1.9, 3.*"  # GHSA-g6x2-hccm-hh4m
+
+[feature.py312.dependencies]
+python = "3.12.*"
+
+[feature.py313.dependencies]
+python = "3.13.*"
+
+[feature.py314.dependencies]
+python = "3.14.*"
+
+[feature.conda-rt.dependencies]
+# Indirect dependencies, resolved from Conda
+bokeh = "3.6.*"  # dask reports
+dash-core-components = "2.*"
+dash-html-components = "2.*"
+dash-table = "5.*"
+defusedxml = ">=0.7.1, 0.7.*"
+fsspec = ">=2022.0"
+geoana = "0.8.*"
+h5py = ">=3.15.1, 3.15.*"
+mkl = ">=2026.1.0, 2026.*"
+pillow = ">=13.0.0, 13.*"  # GHSA-wqgw-9xfh-qf2g
+psutil = ">=7.2.2, 7.2.*"
+pymatsolver = "0.3.*"
+scikit-image = "0.26.*"
+widgetsnbextension = "*"
+zarr = ">=2.14.2, 2.14.*"
+
+# Optional, for the Coordinate Transformation and Export apps
+[feature.optional-io.dependencies]
+fiona = ">=1.10.1, 1.10.*"
+gdal = ">=3.13.3, 3.13.*"
+shapely = ">=2.2.0, 2.2.*"
+
+[feature.dev.dependencies]
+pygments = "*"
+ipython = "*"
+pixi-pycharm = "*"
+
+[feature.dev.tasks]
+repl = "ipython"
+
+[feature.test.dependencies]
+packaging = "*"
+pytest = "*"
+pytest-cov = "*"
+pyyaml = "*"
+
+[feature.test.tasks]
+test = { cmd = "pytest --cov --cov-report=xml", description = "Run tests with coverage" }
+
+[feature.test.tasks.test-local]
+description = "Run tests with sibling checkouts as dependencies"
+args = [{ arg = "packages", default = "geoh5py grid-apps geoapps-utils simpeg curve-apps surface-apps simpeg-drivers" }]
+depends-on = [
+    { task = "use-local-deps", args = ["{{ packages }}"] },
+]
+cmd = "uv pip show --python \"$CONDA_PREFIX\" geoh5py grid-apps geoapps-utils mira-simpeg curve-apps surface-apps simpeg-drivers && pytest --cov --cov-report=xml"
+
+[feature.lint.dependencies]
+pylint = ">=4.0.9, 4.*"
+
+[feature.lint.tasks]
+lint = { cmd = "pylint", description = "Run pylint" }
+
+[feature.root.dependencies]
+poetry-core = ">=2.2.1"
+poetry-dynamic-versioning = ">=1.9.1, 1.*"
+uv = "*"
+
+[feature.root.tasks._install-root-no-deps]
+cmd = "uv pip install --python \"$CONDA_PREFIX\" --no-build-isolation --no-deps -e ."
+
+[feature.root.tasks.install-root]
+description = "Install the local package in editable mode and verify dependency compatibility"
+depends-on = ["_install-root-no-deps"]
+cmd = "uv pip check --python \"$CONDA_PREFIX\""
+
+[feature.docs.dependencies]
+ipykernel = "*"
+ipywidgets = "*"
+jinja2 = "*"
+jupyter-sphinx = "*"
+nbsphinx = "*"
+numpydoc = "*"
+packaging = "*"
+pandoc = "*"
+plotly = "*"
+sphinx = "*"
+sphinx-gallery = "*"
+sphinx-issues = "*"
+sphinx-rtd-theme = "*"
+sphinxcontrib-googleanalytics = "*"
+
+[feature.docs.tasks.build-docs]
+args = [
+    { arg = "builder", default = "html" },
+    { arg = "outputdir", default = "docs/_build" },
+]
+depends-on = ["_install-root-no-deps"]
+cmd = "sphinx-build -T -W -b {{builder}} docs {{outputdir}}/{{builder}}"
+
+[tasks.start]
+description = "Start the geoapps notebooks"
+depends-on = ["_install-root-no-deps"]
+cmd = "python -m geoapps.scripts.start_notebook"
+
+[tasks.clear-notebooks]
+description = "Clear outputs and execution counts in geoapps, tests, and geoapps-assets notebooks"
+cmd = "python -m nbconvert --clear-output --inplace --NbConvertApp.recursive_glob=True \"geoapps/**/*.ipynb\" \"tests/**/*.ipynb\" \"geoapps-assets/**/*.ipynb\""
+
+[tasks.test-pyvers]
+description = "Run tests across supported Python versions"
+depends-on = [
+    {task = "test", environment = "py312"},
+    {task = "test", environment = "py313"},
+    {task = "test", environment = "py314"},
+]
+
+[tasks.show-pip-source]
+description = "Display installed package metadata and source"
+args = [{ arg = "packages", default = "geoh5py grid-apps geoapps-utils mira-simpeg curve-apps surface-apps simpeg-drivers" }]
+cmd = "uv pip show --python \"$CONDA_PREFIX\" {{ packages }}"
+
+[tasks.use-local-deps]
+description = "Install editable dependencies from sibling checkouts without changing Conda packages"
+args = [{ arg = "packages", default = "geoh5py grid-apps geoapps-utils mira-simpeg curve-apps surface-apps simpeg-drivers" }]
+cmd = """
+uv pip install --python "$CONDA_PREFIX" --no-deps --force-reinstall \
+{% for package in packages | split %} -e ../{{ package | trim }}{% endfor %} \
+&& uv pip check --python "$CONDA_PREFIX"
+"""

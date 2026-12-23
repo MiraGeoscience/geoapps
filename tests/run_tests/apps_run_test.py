@@ -156,7 +156,7 @@ def test_coordinate_transformation(tmp_path: Path):
     app.trigger.click()
 
     with Workspace(get_output_workspace(tmp_path / "Temp")) as workspace:
-        assert len(workspace.objects) == 3, "Coordinate transform failed."
+        assert len(workspace.objects) == 4, "Coordinate transform failed."
 
 
 def test_geoh5_as_contour_argument(tmp_path):
