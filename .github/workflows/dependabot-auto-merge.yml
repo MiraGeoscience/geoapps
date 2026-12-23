@@ -6,7 +6,7 @@ on:
 
 jobs:
   call-workflow-dependabot-auto-merge:
-    uses: MiraGeoscience/CI-tools/.github/workflows/reusable-dependabot-auto-merge.yml@7241532854727d993872b67fc761139b8438615b # v3.12.0
+    uses: MiraGeoscience/CI-tools/.github/workflows/reusable-dependabot-auto-merge.yml@9cdc0d3e4cff0128b3fb7af8dc3d729576bdffd3 # v4.2.0
     permissions:
       contents: write
       pull-requests: write
