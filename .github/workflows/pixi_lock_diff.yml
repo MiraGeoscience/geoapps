@@ -17,7 +17,7 @@ permissions: {}
 jobs:
   call-workflow-pixi-lock-diff:
     name: Pixi lock diff
-    uses: MiraGeoscience/CI-tools/.github/workflows/reusable-pixi-lock_diff.yml@4a000ba323d8818b874c907dd7cfb3b29960cba4 # v4.1.0
+    uses: MiraGeoscience/CI-tools/.github/workflows/reusable-pixi-lock_diff.yml@9cdc0d3e4cff0128b3fb7af8dc3d729576bdffd3 # v4.2.0
     permissions:
       contents: read
       pull-requests: write

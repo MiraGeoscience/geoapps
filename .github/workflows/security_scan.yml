@@ -30,4 +30,4 @@ jobs:
       security-events: write
       contents: read
       actions: read
-    uses: MiraGeoscience/CI-tools/.github/workflows/reusable-zizmor.yml@40e4f41b8195844608f93eb613ce4ce8a0a1b76e # v4.0.0
+    uses: MiraGeoscience/CI-tools/.github/workflows/reusable-zizmor.yml@9cdc0d3e4cff0128b3fb7af8dc3d729576bdffd3 # v4.2.0
